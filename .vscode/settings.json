@@ -14,5 +14,8 @@
     ],
     "notebook.codeActionsOnSave": {
         
-    }
+    },
+    "workbench.editor.enablePreviewFromCodeNavigation": true,
+    "workbench.editor.enablePreviewFromQuickOpen": true,
+    "markdown.validate.enabled": true
 }
