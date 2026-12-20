@@ -7,6 +7,7 @@ import { Toaster } from "sonner";
 import NativeAndroidBootstrap from "@/components/NativeAndroidBootstrap";
 import SiteNavigation from "@/components/SiteNavigation";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
+import { publicPath } from "@/lib/publicPath";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -24,7 +25,6 @@ export const metadata: Metadata = {
   title: "Evoline — the evolution-first Pokédex",
   description:
     "Evoline: the evolution-first Pokédex. See how far every evolution really is. A free, offline-first Pokémon GO companion.",
-  manifest: "/manifest.webmanifest",
 };
 
 export const viewport: Viewport = {

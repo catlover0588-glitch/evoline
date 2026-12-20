@@ -8,6 +8,7 @@ import { getAllSpecies } from "@/lib/data";
 import { makeResolver, parseJSON } from "@/lib/importExport";
 import { type Incubating } from "@/lib/plan";
 import { saveCollection } from "@/lib/collection";
+import { publicPath } from "@/lib/publicPath";
 
 const COLLECTION_KEY = "evoline_collection_v1";
 const INCUBATOR_KEY = "evoline_incubator_v1";
@@ -15,7 +16,7 @@ const INCUBATOR_KEY = "evoline_incubator_v1";
 async function seedCollection(): Promise<void> {
   if (window.localStorage.getItem(COLLECTION_KEY) !== null) return;
 
-  const response = await fetch("/android-collection-seed.json", { cache: "no-store" });
+  const response = await fetch(publicPath("/evoline-collection.json"), { cache: "no-store" });
   if (!response.ok) {
     throw new Error(`Collection seed request failed (${response.status}).`);
   }
@@ -54,7 +55,7 @@ function isIncubatorList(value: unknown): value is Incubating[] {
 async function seedIncubator(): Promise<void> {
   if (window.localStorage.getItem(INCUBATOR_KEY) !== null) return;
 
-  const response = await fetch("/android-incubator-seed.json", { cache: "no-store" });
+  const response = await fetch(publicPath("/android-incubator-seed.json"), { cache: "no-store" });
   if (!response.ok) {
     throw new Error(`Incubator seed request failed (${response.status}).`);
   }
