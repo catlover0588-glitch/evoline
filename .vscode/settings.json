@@ -1,0 +1,18 @@
+{
+    "tasks.tasks": [
+        {
+            "type": "npm",
+            "script": "install",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "label": "npm: install",
+            "detail": "install dependencies from package"
+        }
+    ],
+    "notebook.codeActionsOnSave": {
+        
+    }
+}

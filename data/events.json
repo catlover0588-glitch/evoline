@@ -1,0 +1,12 @@
+[
+ { "id": "spotlight", "name": "Spotlight Hour", "weekday": 2, "time": "18:00", "durationMin": 60,
+   "note": "A featured Pokémon spawns everywhere for one hour." },
+ { "id": "raid-hour", "name": "Raid Hour", "weekday": 3, "time": "18:00", "durationMin": 60,
+   "note": "A featured raid boss takes over most gyms." },
+ { "id": "community-day", "name": "Community Day (typical)", "weekday": 6, "time": "14:00", "durationMin": 180,
+   "note": "Date and hours vary each month — check the in-game news." },
+ { "id": "rocket-takeover", "name": "Team GO Rocket takeover (typical)", "weekday": 0, "time": "00:00", "durationMin": 1440,
+   "note": "Approximate weekly window — actual dates vary." },
+ { "id": "gbl-reset", "name": "GO Battle League set refresh", "weekday": 1, "time": "13:00", "durationMin": 30,
+   "note": "Approximate time for the weekly cup rotation." }
+]

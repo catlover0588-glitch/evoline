@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "sonarqube": {
+      "command": "docker",
+      "args": [
+        "run",
+        "--init",
+        "--pull=always",
+        "-i",
+        "--rm",
+        "-v",
+        "C:\\Users\\Julie\\.winapp\\evoline\\godex-starter:/app/mcp-workspace:rw",
+        "-e",
+        "SONARQUBE_TOKEN",
+        "-e",
+        "SONARQUBE_URL",
+        "-e",
+        "SONARQUBE_TOOLSETS",
+        "sonarsource/sonarqube-mcp"
+      ],
+      "env": {
+        "SONARQUBE_TOKEN": "<YourSonarQubeUserToken>",
+        "SONARQUBE_URL": "http://localhost:9000",
+        "SONARQUBE_TOOLSETS": "analysis,ide,issues,security-hotspots,quality-gates,rules,duplications,measures,dependency-risks,coverage,cag,agentic-readiness,architecture"
+      }
+    }
+  }
+}

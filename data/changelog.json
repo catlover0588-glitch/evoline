@@ -1,0 +1,1026 @@
+[
+ {
+  "date": "2026-12-05",
+  "source": "pokeminers (local file)",
+  "entries": [
+   {
+    "type": "species_added",
+    "label": "Caterpie (#10)"
+   },
+   {
+    "type": "species_added",
+    "label": "Metapod (#11)"
+   },
+   {
+    "type": "species_added",
+    "label": "Butterfree (#12)"
+   },
+   {
+    "type": "species_added",
+    "label": "Weedle (#13)"
+   },
+   {
+    "type": "species_added",
+    "label": "Kakuna (#14)"
+   },
+   {
+    "type": "species_added",
+    "label": "Beedrill (#15)"
+   },
+   {
+    "type": "species_added",
+    "label": "Pidgey (#16)"
+   },
+   {
+    "type": "species_added",
+    "label": "Pidgeotto (#17)"
+   },
+   {
+    "type": "species_added",
+    "label": "Pidgeot (#18)"
+   },
+   {
+    "type": "species_added",
+    "label": "Rattata (#19)"
+   },
+   {
+    "type": "species_added",
+    "label": "Raticate (#20)"
+   },
+   {
+    "type": "species_added",
+    "label": "Spearow (#21)"
+   },
+   {
+    "type": "species_added",
+    "label": "Fearow (#22)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ekans (#23)"
+   },
+   {
+    "type": "species_added",
+    "label": "Arbok (#24)"
+   },
+   {
+    "type": "species_added",
+    "label": "Sandshrew (#27)"
+   },
+   {
+    "type": "species_added",
+    "label": "Sandslash (#28)"
+   },
+   {
+    "type": "species_added",
+    "label": "Nidoran-F (#29)"
+   },
+   {
+    "type": "species_added",
+    "label": "Nidorina (#30)"
+   },
+   {
+    "type": "species_added",
+    "label": "Nidoqueen (#31)"
+   },
+   {
+    "type": "species_added",
+    "label": "Nidoran-M (#32)"
+   },
+   {
+    "type": "species_added",
+    "label": "Nidorino (#33)"
+   },
+   {
+    "type": "species_added",
+    "label": "Nidoking (#34)"
+   },
+   {
+    "type": "species_added",
+    "label": "Clefairy (#35)"
+   },
+   {
+    "type": "species_added",
+    "label": "Clefable (#36)"
+   },
+   {
+    "type": "species_added",
+    "label": "Vulpix (#37)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ninetales (#38)"
+   },
+   {
+    "type": "species_added",
+    "label": "Jigglypuff (#39)"
+   },
+   {
+    "type": "species_added",
+    "label": "Wigglytuff (#40)"
+   },
+   {
+    "type": "species_added",
+    "label": "Zubat (#41)"
+   },
+   {
+    "type": "species_added",
+    "label": "Golbat (#42)"
+   },
+   {
+    "type": "species_added",
+    "label": "Oddish (#43)"
+   },
+   {
+    "type": "species_added",
+    "label": "Gloom (#44)"
+   },
+   {
+    "type": "species_added",
+    "label": "Vileplume (#45)"
+   },
+   {
+    "type": "species_added",
+    "label": "Paras (#46)"
+   },
+   {
+    "type": "species_added",
+    "label": "Parasect (#47)"
+   },
+   {
+    "type": "species_added",
+    "label": "Venonat (#48)"
+   },
+   {
+    "type": "species_added",
+    "label": "Venomoth (#49)"
+   },
+   {
+    "type": "species_added",
+    "label": "Diglett (#50)"
+   },
+   {
+    "type": "species_added",
+    "label": "Dugtrio (#51)"
+   },
+   {
+    "type": "species_added",
+    "label": "Meowth (#52)"
+   },
+   {
+    "type": "species_added",
+    "label": "Persian (#53)"
+   },
+   {
+    "type": "species_added",
+    "label": "Psyduck (#54)"
+   },
+   {
+    "type": "species_added",
+    "label": "Golduck (#55)"
+   },
+   {
+    "type": "species_added",
+    "label": "Mankey (#56)"
+   },
+   {
+    "type": "species_added",
+    "label": "Primeape (#57)"
+   },
+   {
+    "type": "species_added",
+    "label": "Growlithe (#58)"
+   },
+   {
+    "type": "species_added",
+    "label": "Arcanine (#59)"
+   },
+   {
+    "type": "species_added",
+    "label": "Poliwag (#60)"
+   },
+   {
+    "type": "species_added",
+    "label": "Poliwhirl (#61)"
+   },
+   {
+    "type": "species_added",
+    "label": "Poliwrath (#62)"
+   },
+   {
+    "type": "species_added",
+    "label": "Bellsprout (#69)"
+   },
+   {
+    "type": "species_added",
+    "label": "Weepinbell (#70)"
+   },
+   {
+    "type": "species_added",
+    "label": "Victreebel (#71)"
+   },
+   {
+    "type": "species_added",
+    "label": "Tentacool (#72)"
+   },
+   {
+    "type": "species_added",
+    "label": "Tentacruel (#73)"
+   },
+   {
+    "type": "species_added",
+    "label": "Geodude (#74)"
+   },
+   {
+    "type": "species_added",
+    "label": "Graveler (#75)"
+   },
+   {
+    "type": "species_added",
+    "label": "Golem (#76)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ponyta (#77)"
+   },
+   {
+    "type": "species_added",
+    "label": "Rapidash (#78)"
+   },
+   {
+    "type": "species_added",
+    "label": "Doduo (#84)"
+   },
+   {
+    "type": "species_added",
+    "label": "Dodrio (#85)"
+   },
+   {
+    "type": "species_added",
+    "label": "Seel (#86)"
+   },
+   {
+    "type": "species_added",
+    "label": "Dewgong (#87)"
+   },
+   {
+    "type": "species_added",
+    "label": "Grimer (#88)"
+   },
+   {
+    "type": "species_added",
+    "label": "Muk (#89)"
+   },
+   {
+    "type": "species_added",
+    "label": "Shellder (#90)"
+   },
+   {
+    "type": "species_added",
+    "label": "Cloyster (#91)"
+   },
+   {
+    "type": "species_added",
+    "label": "Drowzee (#96)"
+   },
+   {
+    "type": "species_added",
+    "label": "Hypno (#97)"
+   },
+   {
+    "type": "species_added",
+    "label": "Krabby (#98)"
+   },
+   {
+    "type": "species_added",
+    "label": "Kingler (#99)"
+   },
+   {
+    "type": "species_added",
+    "label": "Voltorb (#100)"
+   },
+   {
+    "type": "species_added",
+    "label": "Electrode (#101)"
+   },
+   {
+    "type": "species_added",
+    "label": "Exeggcute (#102)"
+   },
+   {
+    "type": "species_added",
+    "label": "Exeggutor (#103)"
+   },
+   {
+    "type": "species_added",
+    "label": "Cubone (#104)"
+   },
+   {
+    "type": "species_added",
+    "label": "Marowak (#105)"
+   },
+   {
+    "type": "species_added",
+    "label": "Hitmonlee (#106)"
+   },
+   {
+    "type": "species_added",
+    "label": "Hitmonchan (#107)"
+   },
+   {
+    "type": "species_added",
+    "label": "Lickitung (#108)"
+   },
+   {
+    "type": "species_added",
+    "label": "Koffing (#109)"
+   },
+   {
+    "type": "species_added",
+    "label": "Weezing (#110)"
+   },
+   {
+    "type": "species_added",
+    "label": "Rhyhorn (#111)"
+   },
+   {
+    "type": "species_added",
+    "label": "Chansey (#113)"
+   },
+   {
+    "type": "species_added",
+    "label": "Tangela (#114)"
+   },
+   {
+    "type": "species_added",
+    "label": "Kangaskhan (#115)"
+   },
+   {
+    "type": "species_added",
+    "label": "Horsea (#116)"
+   },
+   {
+    "type": "species_added",
+    "label": "Goldeen (#118)"
+   },
+   {
+    "type": "species_added",
+    "label": "Seaking (#119)"
+   },
+   {
+    "type": "species_added",
+    "label": "Staryu (#120)"
+   },
+   {
+    "type": "species_added",
+    "label": "Starmie (#121)"
+   },
+   {
+    "type": "species_added",
+    "label": "Mr. Mime (#122)"
+   },
+   {
+    "type": "species_added",
+    "label": "Jynx (#124)"
+   },
+   {
+    "type": "species_added",
+    "label": "Electabuzz (#125)"
+   },
+   {
+    "type": "species_added",
+    "label": "Magmar (#126)"
+   },
+   {
+    "type": "species_added",
+    "label": "Pinsir (#127)"
+   },
+   {
+    "type": "species_added",
+    "label": "Tauros (#128)"
+   },
+   {
+    "type": "species_added",
+    "label": "Lapras (#131)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ditto (#132)"
+   },
+   {
+    "type": "species_added",
+    "label": "Omanyte (#138)"
+   },
+   {
+    "type": "species_added",
+    "label": "Omastar (#139)"
+   },
+   {
+    "type": "species_added",
+    "label": "Kabuto (#140)"
+   },
+   {
+    "type": "species_added",
+    "label": "Kabutops (#141)"
+   },
+   {
+    "type": "species_added",
+    "label": "Aerodactyl (#142)"
+   },
+   {
+    "type": "species_added",
+    "label": "Snorlax (#143)"
+   },
+   {
+    "type": "species_added",
+    "label": "Articuno (#144)"
+   },
+   {
+    "type": "species_added",
+    "label": "Zapdos (#145)"
+   },
+   {
+    "type": "species_added",
+    "label": "Moltres (#146)"
+   },
+   {
+    "type": "species_added",
+    "label": "Mewtwo (#150)"
+   },
+   {
+    "type": "species_added",
+    "label": "Mew (#151)"
+   },
+   {
+    "type": "species_added",
+    "label": "Chikorita (#152)"
+   },
+   {
+    "type": "species_added",
+    "label": "Bayleef (#153)"
+   },
+   {
+    "type": "species_added",
+    "label": "Meganium (#154)"
+   },
+   {
+    "type": "species_added",
+    "label": "Cyndaquil (#155)"
+   },
+   {
+    "type": "species_added",
+    "label": "Quilava (#156)"
+   },
+   {
+    "type": "species_added",
+    "label": "Typhlosion (#157)"
+   },
+   {
+    "type": "species_added",
+    "label": "Totodile (#158)"
+   },
+   {
+    "type": "species_added",
+    "label": "Croconaw (#159)"
+   },
+   {
+    "type": "species_added",
+    "label": "Feraligatr (#160)"
+   },
+   {
+    "type": "species_added",
+    "label": "Sentret (#161)"
+   },
+   {
+    "type": "species_added",
+    "label": "Furret (#162)"
+   },
+   {
+    "type": "species_added",
+    "label": "Hoothoot (#163)"
+   },
+   {
+    "type": "species_added",
+    "label": "Noctowl (#164)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ledyba (#165)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ledian (#166)"
+   },
+   {
+    "type": "species_added",
+    "label": "Spinarak (#167)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ariados (#168)"
+   },
+   {
+    "type": "species_added",
+    "label": "Crobat (#169)"
+   },
+   {
+    "type": "species_added",
+    "label": "Chinchou (#170)"
+   },
+   {
+    "type": "species_added",
+    "label": "Lanturn (#171)"
+   },
+   {
+    "type": "species_added",
+    "label": "Cleffa (#173)"
+   },
+   {
+    "type": "species_added",
+    "label": "Igglybuff (#174)"
+   },
+   {
+    "type": "species_added",
+    "label": "Natu (#177)"
+   },
+   {
+    "type": "species_added",
+    "label": "Xatu (#178)"
+   },
+   {
+    "type": "species_added",
+    "label": "Mareep (#179)"
+   },
+   {
+    "type": "species_added",
+    "label": "Flaaffy (#180)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ampharos (#181)"
+   },
+   {
+    "type": "species_added",
+    "label": "Bellossom (#182)"
+   },
+   {
+    "type": "species_added",
+    "label": "Marill (#183)"
+   },
+   {
+    "type": "species_added",
+    "label": "Azumarill (#184)"
+   },
+   {
+    "type": "species_added",
+    "label": "Sudowoodo (#185)"
+   },
+   {
+    "type": "species_added",
+    "label": "Politoed (#186)"
+   },
+   {
+    "type": "species_added",
+    "label": "Hoppip (#187)"
+   },
+   {
+    "type": "species_added",
+    "label": "Skiploom (#188)"
+   },
+   {
+    "type": "species_added",
+    "label": "Jumpluff (#189)"
+   },
+   {
+    "type": "species_added",
+    "label": "Aipom (#190)"
+   },
+   {
+    "type": "species_added",
+    "label": "Sunkern (#191)"
+   },
+   {
+    "type": "species_added",
+    "label": "Sunflora (#192)"
+   },
+   {
+    "type": "species_added",
+    "label": "Yanma (#193)"
+   },
+   {
+    "type": "species_added",
+    "label": "Wooper (#194)"
+   },
+   {
+    "type": "species_added",
+    "label": "Quagsire (#195)"
+   },
+   {
+    "type": "species_added",
+    "label": "Murkrow (#198)"
+   },
+   {
+    "type": "species_added",
+    "label": "Misdreavus (#200)"
+   },
+   {
+    "type": "species_added",
+    "label": "Unown (#201)"
+   },
+   {
+    "type": "species_added",
+    "label": "Wobbuffet (#202)"
+   },
+   {
+    "type": "species_added",
+    "label": "Girafarig (#203)"
+   },
+   {
+    "type": "species_added",
+    "label": "Pineco (#204)"
+   },
+   {
+    "type": "species_added",
+    "label": "Forretress (#205)"
+   },
+   {
+    "type": "species_added",
+    "label": "Dunsparce (#206)"
+   },
+   {
+    "type": "species_added",
+    "label": "Gligar (#207)"
+   },
+   {
+    "type": "species_added",
+    "label": "Snubbull (#209)"
+   },
+   {
+    "type": "species_added",
+    "label": "Granbull (#210)"
+   },
+   {
+    "type": "species_added",
+    "label": "Qwilfish (#211)"
+   },
+   {
+    "type": "species_added",
+    "label": "Shuckle (#213)"
+   },
+   {
+    "type": "species_added",
+    "label": "Heracross (#214)"
+   },
+   {
+    "type": "species_added",
+    "label": "Sneasel (#215)"
+   },
+   {
+    "type": "species_added",
+    "label": "Teddiursa (#216)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ursaring (#217)"
+   },
+   {
+    "type": "species_added",
+    "label": "Slugma (#218)"
+   },
+   {
+    "type": "species_added",
+    "label": "Magcargo (#219)"
+   },
+   {
+    "type": "species_added",
+    "label": "Swinub (#220)"
+   },
+   {
+    "type": "species_added",
+    "label": "Piloswine (#221)"
+   },
+   {
+    "type": "species_added",
+    "label": "Corsola (#222)"
+   },
+   {
+    "type": "species_added",
+    "label": "Remoraid (#223)"
+   },
+   {
+    "type": "species_added",
+    "label": "Octillery (#224)"
+   },
+   {
+    "type": "species_added",
+    "label": "Delibird (#225)"
+   },
+   {
+    "type": "species_added",
+    "label": "Mantine (#226)"
+   },
+   {
+    "type": "species_added",
+    "label": "Skarmory (#227)"
+   },
+   {
+    "type": "species_added",
+    "label": "Houndour (#228)"
+   },
+   {
+    "type": "species_added",
+    "label": "Houndoom (#229)"
+   },
+   {
+    "type": "species_added",
+    "label": "Phanpy (#231)"
+   },
+   {
+    "type": "species_added",
+    "label": "Donphan (#232)"
+   },
+   {
+    "type": "species_added",
+    "label": "Stantler (#234)"
+   },
+   {
+    "type": "species_added",
+    "label": "Smeargle (#235)"
+   },
+   {
+    "type": "species_added",
+    "label": "Tyrogue (#236)"
+   },
+   {
+    "type": "species_added",
+    "label": "Hitmontop (#237)"
+   },
+   {
+    "type": "species_added",
+    "label": "Smoochum (#238)"
+   },
+   {
+    "type": "species_added",
+    "label": "Elekid (#239)"
+   },
+   {
+    "type": "species_added",
+    "label": "Magby (#240)"
+   },
+   {
+    "type": "species_added",
+    "label": "Miltank (#241)"
+   },
+   {
+    "type": "species_added",
+    "label": "Blissey (#242)"
+   },
+   {
+    "type": "species_added",
+    "label": "Raikou (#243)"
+   },
+   {
+    "type": "species_added",
+    "label": "Entei (#244)"
+   },
+   {
+    "type": "species_added",
+    "label": "Suicune (#245)"
+   },
+   {
+    "type": "species_added",
+    "label": "Larvitar (#246)"
+   },
+   {
+    "type": "species_added",
+    "label": "Pupitar (#247)"
+   },
+   {
+    "type": "species_added",
+    "label": "Tyranitar (#248)"
+   },
+   {
+    "type": "species_added",
+    "label": "Lugia (#249)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ho-Oh (#250)"
+   },
+   {
+    "type": "species_added",
+    "label": "Celebi (#251)"
+   },
+   {
+    "type": "species_added",
+    "label": "Treecko (#252)"
+   },
+   {
+    "type": "species_added",
+    "label": "Grovyle (#253)"
+   },
+   {
+    "type": "species_added",
+    "label": "Sceptile (#254)"
+   },
+   {
+    "type": "species_added",
+    "label": "Torchic (#255)"
+   },
+   {
+    "type": "species_added",
+    "label": "Combusken (#256)"
+   },
+   {
+    "type": "species_added",
+    "label": "Blaziken (#257)"
+   },
+   {
+    "type": "species_added",
+    "label": "Mudkip (#258)"
+   },
+   {
+    "type": "species_added",
+    "label": "Marshtomp (#259)"
+   },
+   {
+    "type": "species_added",
+    "label": "Swampert (#260)"
+   },
+   {
+    "type": "species_added",
+    "label": "Poochyena (#261)"
+   },
+   {
+    "type": "species_added",
+    "label": "Mightyena (#262)"
+   },
+   {
+    "type": "species_added",
+    "label": "Zigzagoon (#263)"
+   },
+   {
+    "type": "species_added",
+    "label": "Linoone (#264)"
+   },
+   {
+    "type": "species_added",
+    "label": "Wurmple (#265)"
+   },
+   {
+    "type": "species_added",
+    "label": "Silcoon (#266)"
+   },
+   {
+    "type": "species_added",
+    "label": "Beautifly (#267)"
+   },
+   {
+    "type": "species_added",
+    "label": "Cascoon (#268)"
+   },
+   {
+    "type": "species_added",
+    "label": "Dustox (#269)"
+   },
+   {
+    "type": "species_added",
+    "label": "Lotad (#270)"
+   },
+   {
+    "type": "species_added",
+    "label": "Lombre (#271)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ludicolo (#272)"
+   },
+   {
+    "type": "species_added",
+    "label": "Seedot (#273)"
+   },
+   {
+    "type": "species_added",
+    "label": "Nuzleaf (#274)"
+   },
+   {
+    "type": "species_added",
+    "label": "Shiftry (#275)"
+   },
+   {
+    "type": "species_added",
+    "label": "Taillow (#276)"
+   },
+   {
+    "type": "species_added",
+    "label": "Swellow (#277)"
+   },
+   {
+    "type": "species_added",
+    "label": "Wingull (#278)"
+   },
+   {
+    "type": "species_added",
+    "label": "Pelipper (#279)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ralts (#280)"
+   },
+   {
+    "type": "species_added",
+    "label": "Kirlia (#281)"
+   },
+   {
+    "type": "species_added",
+    "label": "Gardevoir (#282)"
+   },
+   {
+    "type": "species_added",
+    "label": "Surskit (#283)"
+   },
+   {
+    "type": "species_added",
+    "label": "Masquerain (#284)"
+   },
+   {
+    "type": "species_added",
+    "label": "Shroomish (#285)"
+   },
+   {
+    "type": "species_added",
+    "label": "Breloom (#286)"
+   },
+   {
+    "type": "species_added",
+    "label": "Slakoth (#287)"
+   },
+   {
+    "type": "species_added",
+    "label": "Vigoroth (#288)"
+   },
+   {
+    "type": "species_added",
+    "label": "Slaking (#289)"
+   },
+   {
+    "type": "species_added",
+    "label": "Nincada (#290)"
+   },
+   {
+    "type": "species_added",
+    "label": "Ninjask (#291)"
+   },
+   {
+    "type": "species_added",
+    "label": "Shedinja (#292)"
+   },
+   {
+    "type": "species_added",
+    "label": "Whismur (#293)"
+   },
+   {
+    "type": "species_added",
+    "label": "Loudred (#294)"
+   },
+   {
+    "type": "species_added",
+    "label": "Exploud (#295)"
+   },
+   {
+    "type": "species_added",
+    "label": "Makuhita (#296)"
+   },
+   {
+    "type": "species_added",
+    "label": "Hariyama (#297)"
+   },
+   {
+    "type": "species_added",
+    "label": "Azurill (#298)"
+   },
+   {
+    "type": "species_added",
+    "label": "Skitty (#300)"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "source": "starter sample (65 species)",
+  "entries": [
+   {
+    "type": "species_added",
+    "label": "Initial sample dex with full evolution requirements"
+   },
+   {
+    "type": "move_added",
+    "label": "Sample move list (fast + charged) with PvE power/energy/duration"
+   },
+   {
+    "type": "form_added",
+    "label": "Regional, costume, Mega and Gigantamax form variants"
+   }
+  ]
+ }
+]

@@ -1,0 +1,6000 @@
+[
+ {
+  "id": "form-1-bulbasaur-0",
+  "baseDexId": 1,
+  "name": "Bulbasaur",
+  "kind": "form",
+  "types": [
+   "Grass",
+   "Poison"
+  ],
+  "note": "Bulbasaur Fall 2019"
+ },
+ {
+  "id": "mega-3",
+  "baseDexId": 3,
+  "name": "Mega Venusaur",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-3-venusaur-2",
+  "baseDexId": 3,
+  "name": "Venusaur",
+  "kind": "form",
+  "types": [
+   "Grass",
+   "Poison"
+  ],
+  "note": "Venusaur Copy 2019"
+ },
+ {
+  "id": "form-4-charmander-4",
+  "baseDexId": 4,
+  "name": "Charmander",
+  "kind": "form",
+  "types": [
+   "Fire"
+  ],
+  "note": "Charmander Fall 2019"
+ },
+ {
+  "id": "mega-6-x",
+  "baseDexId": 6,
+  "name": "Mega Charizard X",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-6-y",
+  "baseDexId": 6,
+  "name": "Mega Charizard Y",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-6-charizard-7",
+  "baseDexId": 6,
+  "name": "Charizard",
+  "kind": "form",
+  "types": [
+   "Fire",
+   "Flying"
+  ],
+  "note": "Charizard Copy 2019"
+ },
+ {
+  "id": "form-7-squirtle-10",
+  "baseDexId": 7,
+  "name": "Squirtle",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Squirtle Fall 2019"
+ },
+ {
+  "id": "mega-9",
+  "baseDexId": 9,
+  "name": "Mega Blastoise",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-9-blastoise-12",
+  "baseDexId": 9,
+  "name": "Blastoise",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Blastoise Copy 2019"
+ },
+ {
+  "id": "form-10-caterpie-14",
+  "baseDexId": 10,
+  "name": "Caterpie",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Caterpie Gofest 2026"
+ },
+ {
+  "id": "mega-15",
+  "baseDexId": 15,
+  "name": "Mega Beedrill",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-18",
+  "baseDexId": 18,
+  "name": "Mega Pidgeot",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "regional-19-rattata-19",
+  "baseDexId": 19,
+  "name": "Alola Rattata",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Dark",
+   "Normal"
+  ],
+  "note": "Rattata Alola"
+ },
+ {
+  "id": "regional-20-raticate-20",
+  "baseDexId": 20,
+  "name": "Alola Raticate",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Dark",
+   "Normal"
+  ],
+  "note": "Raticate Alola",
+  "stats": {
+   "attack": 135,
+   "defense": 154,
+   "stamina": 181
+  }
+ },
+ {
+  "id": "costume-25-pikachu-21",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Adventure Hat 2020"
+ },
+ {
+  "id": "form-25-pikachu-22",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Anniversary 2026"
+ },
+ {
+  "id": "form-25-pikachu-23",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Anniversary 2026 Malaysia 01"
+ },
+ {
+  "id": "form-25-pikachu-24",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Anniversary 2026 Philippine 01"
+ },
+ {
+  "id": "form-25-pikachu-25",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Anniversary 2026 Singapore 01"
+ },
+ {
+  "id": "form-25-pikachu-26",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Anniversary 2026 Taiwan 01"
+ },
+ {
+  "id": "form-25-pikachu-27",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Bb 2026"
+ },
+ {
+  "id": "form-25-pikachu-28",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Copy 2019"
+ },
+ {
+  "id": "costume-25-pikachu-29",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Costume 2020"
+ },
+ {
+  "id": "costume-25-pikachu-30",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Diwali 2024"
+ },
+ {
+  "id": "form-25-pikachu-31",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Doctor"
+ },
+ {
+  "id": "form-25-pikachu-32",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Fall 2019"
+ },
+ {
+  "id": "form-25-pikachu-33",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Flying 01"
+ },
+ {
+  "id": "form-25-pikachu-34",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Flying 02"
+ },
+ {
+  "id": "form-25-pikachu-35",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Flying 03"
+ },
+ {
+  "id": "form-25-pikachu-36",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Flying 04"
+ },
+ {
+  "id": "form-25-pikachu-37",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Flying 5th Anniv"
+ },
+ {
+  "id": "form-25-pikachu-38",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Flying Okinawa"
+ },
+ {
+  "id": "form-25-pikachu-39",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Fossil 2026"
+ },
+ {
+  "id": "costume-25-pikachu-40",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2022"
+ },
+ {
+  "id": "costume-25-pikachu-41",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2024 Mtiara"
+ },
+ {
+  "id": "costume-25-pikachu-42",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2024 Stiara"
+ },
+ {
+  "id": "costume-25-pikachu-43",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2025 Goggles Blue"
+ },
+ {
+  "id": "costume-25-pikachu-44",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2025 Goggles Red"
+ },
+ {
+  "id": "costume-25-pikachu-45",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2025 Goggles Yellow"
+ },
+ {
+  "id": "costume-25-pikachu-46",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2025 Monocle Blue"
+ },
+ {
+  "id": "costume-25-pikachu-47",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2025 Monocle Red"
+ },
+ {
+  "id": "costume-25-pikachu-48",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2025 Monocle Yellow"
+ },
+ {
+  "id": "form-25-pikachu-49",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2026 Cap Blue"
+ },
+ {
+  "id": "form-25-pikachu-50",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2026 Cap Red"
+ },
+ {
+  "id": "form-25-pikachu-51",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gofest 2026 Cap Yellow"
+ },
+ {
+  "id": "costume-25-pikachu-52",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2024 A"
+ },
+ {
+  "id": "costume-25-pikachu-53",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2024 A 02"
+ },
+ {
+  "id": "costume-25-pikachu-54",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2024 B"
+ },
+ {
+  "id": "costume-25-pikachu-55",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2024 B 02"
+ },
+ {
+  "id": "costume-25-pikachu-56",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2025 A"
+ },
+ {
+  "id": "costume-25-pikachu-57",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2025 A 02"
+ },
+ {
+  "id": "costume-25-pikachu-58",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2025 B"
+ },
+ {
+  "id": "costume-25-pikachu-59",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2025 B 02"
+ },
+ {
+  "id": "form-25-pikachu-60",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2026 A"
+ },
+ {
+  "id": "form-25-pikachu-61",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2026 A 02"
+ },
+ {
+  "id": "form-25-pikachu-62",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2026 B"
+ },
+ {
+  "id": "form-25-pikachu-63",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2026 B 02"
+ },
+ {
+  "id": "form-25-pikachu-64",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2026 C"
+ },
+ {
+  "id": "form-25-pikachu-65",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Gotour 2026 C 02"
+ },
+ {
+  "id": "form-25-pikachu-66",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Horizons"
+ },
+ {
+  "id": "form-25-pikachu-67",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Jeju"
+ },
+ {
+  "id": "form-25-pikachu-68",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Kariyushi"
+ },
+ {
+  "id": "form-25-pikachu-69",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Kurta"
+ },
+ {
+  "id": "form-25-pikachu-70",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Pop Star"
+ },
+ {
+  "id": "form-25-pikachu-71",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Pxp 2026"
+ },
+ {
+  "id": "form-25-pikachu-72",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Rock Star"
+ },
+ {
+  "id": "costume-25-pikachu-73",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Summer 2023 A"
+ },
+ {
+  "id": "costume-25-pikachu-74",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Summer 2023 B"
+ },
+ {
+  "id": "costume-25-pikachu-75",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Summer 2023 C"
+ },
+ {
+  "id": "costume-25-pikachu-76",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Summer 2023 D"
+ },
+ {
+  "id": "costume-25-pikachu-77",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Summer 2023 E"
+ },
+ {
+  "id": "form-25-pikachu-78",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Tshirt 01"
+ },
+ {
+  "id": "form-25-pikachu-79",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Tshirt 02"
+ },
+ {
+  "id": "form-25-pikachu-80",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Tshirt 03"
+ },
+ {
+  "id": "form-25-pikachu-81",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Visor 2026"
+ },
+ {
+  "id": "form-25-pikachu-82",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Vs 2019"
+ },
+ {
+  "id": "costume-25-pikachu-83",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Wcs 2022"
+ },
+ {
+  "id": "costume-25-pikachu-84",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Wcs 2023"
+ },
+ {
+  "id": "costume-25-pikachu-85",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Wcs 2024"
+ },
+ {
+  "id": "costume-25-pikachu-86",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Wcs 2025"
+ },
+ {
+  "id": "form-25-pikachu-87",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Wcs 2026"
+ },
+ {
+  "id": "costume-25-pikachu-88",
+  "baseDexId": 25,
+  "name": "Pikachu",
+  "kind": "costume",
+  "types": [
+   "Electric"
+  ],
+  "note": "Pikachu Winter 2020"
+ },
+ {
+  "id": "mega-26-x",
+  "baseDexId": 26,
+  "name": "Mega Raichu X",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-26-y",
+  "baseDexId": 26,
+  "name": "Mega Raichu Y",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "regional-26-raichu-91",
+  "baseDexId": 26,
+  "name": "Alola Raichu",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Electric",
+   "Psychic"
+  ],
+  "note": "Raichu Alola",
+  "stats": {
+   "attack": 201,
+   "defense": 154,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "regional-27-sandshrew-94",
+  "baseDexId": 27,
+  "name": "Alola Sandshrew",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Ice",
+   "Steel"
+  ],
+  "note": "Sandshrew Alola",
+  "stats": {
+   "attack": 125,
+   "defense": 129,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "regional-28-sandslash-95",
+  "baseDexId": 28,
+  "name": "Alola Sandslash",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Ice",
+   "Steel"
+  ],
+  "note": "Sandslash Alola",
+  "stats": {
+   "attack": 177,
+   "defense": 195,
+   "stamina": 181
+  }
+ },
+ {
+  "id": "regional-37-vulpix-96",
+  "baseDexId": 37,
+  "name": "Alola Vulpix",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Ice"
+  ],
+  "note": "Vulpix Alola"
+ },
+ {
+  "id": "regional-38-ninetales-97",
+  "baseDexId": 38,
+  "name": "Alola Ninetales",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Ice",
+   "Fairy"
+  ],
+  "note": "Ninetales Alola",
+  "stats": {
+   "attack": 170,
+   "defense": 193,
+   "stamina": 177
+  }
+ },
+ {
+  "id": "regional-50-diglett-98",
+  "baseDexId": 50,
+  "name": "Alola Diglett",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Ground",
+   "Steel"
+  ],
+  "note": "Diglett Alola",
+  "stats": {
+   "attack": 108,
+   "defense": 81,
+   "stamina": 67
+  }
+ },
+ {
+  "id": "regional-51-dugtrio-99",
+  "baseDexId": 51,
+  "name": "Alola Dugtrio",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Ground",
+   "Steel"
+  ],
+  "note": "Dugtrio Alola",
+  "stats": {
+   "attack": 201,
+   "defense": 142,
+   "stamina": 111
+  }
+ },
+ {
+  "id": "regional-52-meowth-100",
+  "baseDexId": 52,
+  "name": "Alola Meowth",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Dark"
+  ],
+  "note": "Meowth Alola",
+  "stats": {
+   "attack": 99,
+   "defense": 78,
+   "stamina": 120
+  }
+ },
+ {
+  "id": "regional-52-meowth-101",
+  "baseDexId": 52,
+  "name": "Galar Meowth",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Steel"
+  ],
+  "note": "Meowth Galarian",
+  "stats": {
+   "attack": 115,
+   "defense": 92,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "regional-53-persian-102",
+  "baseDexId": 53,
+  "name": "Alola Persian",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Dark"
+  ],
+  "note": "Persian Alola",
+  "stats": {
+   "attack": 158,
+   "defense": 136,
+   "stamina": 163
+  }
+ },
+ {
+  "id": "costume-54-psyduck-103",
+  "baseDexId": 54,
+  "name": "Psyduck",
+  "kind": "costume",
+  "types": [
+   "Water"
+  ],
+  "note": "Psyduck Swim 2025"
+ },
+ {
+  "id": "regional-58-growlithe-104",
+  "baseDexId": 58,
+  "name": "Hisui Growlithe",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Fire",
+   "Rock"
+  ],
+  "note": "Growlithe Hisuian",
+  "stats": {
+   "attack": 142,
+   "defense": 92,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "regional-59-arcanine-105",
+  "baseDexId": 59,
+  "name": "Hisui Arcanine",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Fire",
+   "Rock"
+  ],
+  "note": "Arcanine Hisuian",
+  "stats": {
+   "attack": 232,
+   "defense": 165,
+   "stamina": 216
+  }
+ },
+ {
+  "id": "mega-65",
+  "baseDexId": 65,
+  "name": "Mega Alakazam",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-71",
+  "baseDexId": 71,
+  "name": "Mega Victreebel",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "regional-74-geodude-110",
+  "baseDexId": 74,
+  "name": "Alola Geodude",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Rock",
+   "Electric"
+  ],
+  "note": "Geodude Alola"
+ },
+ {
+  "id": "regional-75-graveler-111",
+  "baseDexId": 75,
+  "name": "Alola Graveler",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Rock",
+   "Electric"
+  ],
+  "note": "Graveler Alola"
+ },
+ {
+  "id": "regional-76-golem-112",
+  "baseDexId": 76,
+  "name": "Alola Golem",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Rock",
+   "Electric"
+  ],
+  "note": "Golem Alola"
+ },
+ {
+  "id": "regional-77-ponyta-113",
+  "baseDexId": 77,
+  "name": "Galar Ponyta",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Ponyta Galarian"
+ },
+ {
+  "id": "regional-78-rapidash-114",
+  "baseDexId": 78,
+  "name": "Galar Rapidash",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Psychic",
+   "Fairy"
+  ],
+  "note": "Rapidash Galarian"
+ },
+ {
+  "id": "costume-79-slowpoke-115",
+  "baseDexId": 79,
+  "name": "Slowpoke",
+  "kind": "costume",
+  "types": [
+   "Water",
+   "Psychic"
+  ],
+  "note": "Slowpoke 2020"
+ },
+ {
+  "id": "regional-79-slowpoke-116",
+  "baseDexId": 79,
+  "name": "Galar Slowpoke",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Slowpoke Galarian"
+ },
+ {
+  "id": "mega-80",
+  "baseDexId": 80,
+  "name": "Mega Slowbro",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "costume-80-slowbro-119",
+  "baseDexId": 80,
+  "name": "Slowbro",
+  "kind": "costume",
+  "types": [
+   "Water",
+   "Psychic"
+  ],
+  "note": "Slowbro 2021"
+ },
+ {
+  "id": "regional-80-slowbro-120",
+  "baseDexId": 80,
+  "name": "Galar Slowbro",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Poison",
+   "Psychic"
+  ],
+  "note": "Slowbro Galarian",
+  "stats": {
+   "attack": 182,
+   "defense": 156,
+   "stamina": 216
+  }
+ },
+ {
+  "id": "regional-83-farfetchd-122",
+  "baseDexId": 83,
+  "name": "Galar Farfetch'd",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Fighting"
+  ],
+  "note": "Galarian Farfetch'd",
+  "stats": {
+   "attack": 174,
+   "defense": 114,
+   "stamina": 141
+  }
+ },
+ {
+  "id": "regional-88-grimer-123",
+  "baseDexId": 88,
+  "name": "Alola Grimer",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Poison",
+   "Dark"
+  ],
+  "note": "Grimer Alola"
+ },
+ {
+  "id": "regional-89-muk-124",
+  "baseDexId": 89,
+  "name": "Alola Muk",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Poison",
+   "Dark"
+  ],
+  "note": "Muk Alola"
+ },
+ {
+  "id": "mega-94",
+  "baseDexId": 94,
+  "name": "Mega Gengar",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "costume-94-gengar-127",
+  "baseDexId": 94,
+  "name": "Gengar",
+  "kind": "costume",
+  "types": [
+   "Ghost",
+   "Poison"
+  ],
+  "note": "Gengar Costume 2020"
+ },
+ {
+  "id": "regional-100-voltorb-129",
+  "baseDexId": 100,
+  "name": "Hisui Voltorb",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Electric",
+   "Grass"
+  ],
+  "note": "Voltorb Hisuian"
+ },
+ {
+  "id": "regional-101-electrode-130",
+  "baseDexId": 101,
+  "name": "Hisui Electrode",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Electric",
+   "Grass"
+  ],
+  "note": "Electrode Hisuian",
+  "stats": {
+   "attack": 176,
+   "defense": 176,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "regional-103-exeggutor-131",
+  "baseDexId": 103,
+  "name": "Alola Exeggutor",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Grass",
+   "Dragon"
+  ],
+  "note": "Exeggutor Alola",
+  "stats": {
+   "attack": 230,
+   "defense": 153,
+   "stamina": 216
+  }
+ },
+ {
+  "id": "regional-105-marowak-132",
+  "baseDexId": 105,
+  "name": "Alola Marowak",
+  "kind": "regional",
+  "region": "Alola",
+  "types": [
+   "Fire",
+   "Ghost"
+  ],
+  "note": "Marowak Alola"
+ },
+ {
+  "id": "regional-110-weezing-133",
+  "baseDexId": 110,
+  "name": "Galar Weezing",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Poison",
+   "Fairy"
+  ],
+  "note": "Weezing Galarian"
+ },
+ {
+  "id": "mega-115",
+  "baseDexId": 115,
+  "name": "Mega Kangaskhan",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-121",
+  "baseDexId": 121,
+  "name": "Mega Starmie",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "regional-122-mr_mime-138",
+  "baseDexId": 122,
+  "name": "Galar Mr. Mime",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Ice",
+   "Psychic"
+  ],
+  "note": "Mr Mime Galarian",
+  "stats": {
+   "attack": 183,
+   "defense": 169,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "mega-127",
+  "baseDexId": 127,
+  "name": "Mega Pinsir",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "regional-128-tauros-141",
+  "baseDexId": 128,
+  "name": "Paldea Tauros",
+  "kind": "regional",
+  "region": "Paldea",
+  "types": [
+   "Fighting",
+   "Water"
+  ],
+  "note": "Tauros Paldea Aqua",
+  "stats": {
+   "attack": 210,
+   "defense": 193,
+   "stamina": 181
+  }
+ },
+ {
+  "id": "regional-128-tauros-142",
+  "baseDexId": 128,
+  "name": "Paldea Tauros",
+  "kind": "regional",
+  "region": "Paldea",
+  "types": [
+   "Fighting",
+   "Fire"
+  ],
+  "note": "Tauros Paldea Blaze",
+  "stats": {
+   "attack": 210,
+   "defense": 193,
+   "stamina": 181
+  }
+ },
+ {
+  "id": "regional-128-tauros-143",
+  "baseDexId": 128,
+  "name": "Paldea Tauros",
+  "kind": "regional",
+  "region": "Paldea",
+  "types": [
+   "Fighting"
+  ],
+  "note": "Tauros Paldea Combat",
+  "stats": {
+   "attack": 210,
+   "defense": 193,
+   "stamina": 181
+  }
+ },
+ {
+  "id": "mega-130",
+  "baseDexId": 130,
+  "name": "Mega Gyarados",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "costume-131-lapras-146",
+  "baseDexId": 131,
+  "name": "Lapras",
+  "kind": "costume",
+  "types": [
+   "Water",
+   "Ice"
+  ],
+  "note": "Lapras Costume 2020"
+ },
+ {
+  "id": "form-132-ditto-147",
+  "baseDexId": 132,
+  "name": "Ditto",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Ditto Spring 2026 A"
+ },
+ {
+  "id": "form-132-ditto-148",
+  "baseDexId": 132,
+  "name": "Ditto",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Ditto Spring 2026 B"
+ },
+ {
+  "id": "costume-133-eevee-149",
+  "baseDexId": 133,
+  "name": "Eevee",
+  "kind": "costume",
+  "types": [
+   "Normal"
+  ],
+  "note": "Eevee Gofest 2024 Mtiara"
+ },
+ {
+  "id": "costume-133-eevee-150",
+  "baseDexId": 133,
+  "name": "Eevee",
+  "kind": "costume",
+  "types": [
+   "Normal"
+  ],
+  "note": "Eevee Gofest 2024 Stiara"
+ },
+ {
+  "id": "mega-142",
+  "baseDexId": 142,
+  "name": "Mega Aerodactyl",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "costume-142-aerodactyl-154",
+  "baseDexId": 142,
+  "name": "Aerodactyl",
+  "kind": "costume",
+  "types": [
+   "Rock",
+   "Flying"
+  ],
+  "note": "Aerodactyl Summer 2023"
+ },
+ {
+  "id": "costume-143-snorlax-155",
+  "baseDexId": 143,
+  "name": "Snorlax",
+  "kind": "costume",
+  "types": [
+   "Normal"
+  ],
+  "note": "Snorlax Wildarea 2024"
+ },
+ {
+  "id": "regional-144-articuno-156",
+  "baseDexId": 144,
+  "name": "Galar Articuno",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Psychic",
+   "Flying"
+  ],
+  "note": "Articuno Galarian",
+  "stats": {
+   "attack": 250,
+   "defense": 197,
+   "stamina": 207
+  }
+ },
+ {
+  "id": "regional-145-zapdos-157",
+  "baseDexId": 145,
+  "name": "Galar Zapdos",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Fighting",
+   "Flying"
+  ],
+  "note": "Zapdos Galarian",
+  "stats": {
+   "attack": 252,
+   "defense": 189,
+   "stamina": 207
+  }
+ },
+ {
+  "id": "regional-146-moltres-158",
+  "baseDexId": 146,
+  "name": "Galar Moltres",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Dark",
+   "Flying"
+  ],
+  "note": "Moltres Galarian",
+  "stats": {
+   "attack": 202,
+   "defense": 231,
+   "stamina": 207
+  }
+ },
+ {
+  "id": "mega-149",
+  "baseDexId": 149,
+  "name": "Mega Dragonite",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-150-x",
+  "baseDexId": 150,
+  "name": "Mega Mewtwo X",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-150-y",
+  "baseDexId": 150,
+  "name": "Mega Mewtwo Y",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-150-mewtwo-163",
+  "baseDexId": 150,
+  "name": "Mewtwo",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Mewtwo A",
+  "stats": {
+   "attack": 182,
+   "defense": 278,
+   "stamina": 214
+  }
+ },
+ {
+  "id": "regional-157-typhlosion-166",
+  "baseDexId": 157,
+  "name": "Hisui Typhlosion",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Fire",
+   "Ghost"
+  ],
+  "note": "Typhlosion Hisuian",
+  "stats": {
+   "attack": 238,
+   "defense": 172,
+   "stamina": 177
+  }
+ },
+ {
+  "id": "mega-181",
+  "baseDexId": 181,
+  "name": "Mega Ampharos",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "costume-185-sudowoodo-169",
+  "baseDexId": 185,
+  "name": "Sudowoodo",
+  "kind": "costume",
+  "types": [
+   "Rock"
+  ],
+  "note": "Sudowoodo Winter 2025"
+ },
+ {
+  "id": "regional-194-wooper-170",
+  "baseDexId": 194,
+  "name": "Paldea Wooper",
+  "kind": "regional",
+  "region": "Paldea",
+  "types": [
+   "Poison",
+   "Ground"
+  ],
+  "note": "Wooper Paldea"
+ },
+ {
+  "id": "costume-196-espeon-171",
+  "baseDexId": 196,
+  "name": "Espeon",
+  "kind": "costume",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Espeon Gofest 2024 Sscarf"
+ },
+ {
+  "id": "costume-197-umbreon-172",
+  "baseDexId": 197,
+  "name": "Umbreon",
+  "kind": "costume",
+  "types": [
+   "Dark"
+  ],
+  "note": "Umbreon Gofest 2024 Mscarf"
+ },
+ {
+  "id": "costume-199-slowking-173",
+  "baseDexId": 199,
+  "name": "Slowking",
+  "kind": "costume",
+  "types": [
+   "Water",
+   "Psychic"
+  ],
+  "note": "Slowking 2022"
+ },
+ {
+  "id": "regional-199-slowking-174",
+  "baseDexId": 199,
+  "name": "Galar Slowking",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Poison",
+   "Psychic"
+  ],
+  "note": "Slowking Galarian",
+  "stats": {
+   "attack": 190,
+   "defense": 180,
+   "stamina": 216
+  }
+ },
+ {
+  "id": "form-201-unown-175",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown A"
+ },
+ {
+  "id": "form-201-unown-176",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown B"
+ },
+ {
+  "id": "form-201-unown-177",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown C"
+ },
+ {
+  "id": "form-201-unown-178",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown D"
+ },
+ {
+  "id": "form-201-unown-179",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown E"
+ },
+ {
+  "id": "form-201-unown-180",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown Exclamation Point"
+ },
+ {
+  "id": "form-201-unown-181",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown F"
+ },
+ {
+  "id": "form-201-unown-182",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown G"
+ },
+ {
+  "id": "form-201-unown-183",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown H"
+ },
+ {
+  "id": "form-201-unown-184",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown I"
+ },
+ {
+  "id": "form-201-unown-185",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown J"
+ },
+ {
+  "id": "form-201-unown-186",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown K"
+ },
+ {
+  "id": "form-201-unown-187",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown L"
+ },
+ {
+  "id": "form-201-unown-188",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown M"
+ },
+ {
+  "id": "form-201-unown-189",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown N"
+ },
+ {
+  "id": "form-201-unown-190",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown O"
+ },
+ {
+  "id": "form-201-unown-191",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown P"
+ },
+ {
+  "id": "form-201-unown-192",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown Q"
+ },
+ {
+  "id": "form-201-unown-193",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown Question Mark"
+ },
+ {
+  "id": "form-201-unown-194",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown R"
+ },
+ {
+  "id": "form-201-unown-195",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown S"
+ },
+ {
+  "id": "form-201-unown-196",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown T"
+ },
+ {
+  "id": "form-201-unown-197",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown U"
+ },
+ {
+  "id": "form-201-unown-198",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown V"
+ },
+ {
+  "id": "form-201-unown-199",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown W"
+ },
+ {
+  "id": "form-201-unown-200",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown X"
+ },
+ {
+  "id": "form-201-unown-201",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown Y"
+ },
+ {
+  "id": "form-201-unown-202",
+  "baseDexId": 201,
+  "name": "Unown",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Unown Z"
+ },
+ {
+  "id": "mega-208",
+  "baseDexId": 208,
+  "name": "Mega Steelix",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "regional-211-qwilfish-205",
+  "baseDexId": 211,
+  "name": "Hisui Qwilfish",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Dark",
+   "Poison"
+  ],
+  "note": "Qwilfish Hisuian",
+  "stats": {
+   "attack": 184,
+   "defense": 151,
+   "stamina": 163
+  }
+ },
+ {
+  "id": "mega-212",
+  "baseDexId": 212,
+  "name": "Mega Scizor",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-214",
+  "baseDexId": 214,
+  "name": "Mega Heracross",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "regional-215-sneasel-210",
+  "baseDexId": 215,
+  "name": "Hisui Sneasel",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Fighting",
+   "Poison"
+  ],
+  "note": "Sneasel Hisuian"
+ },
+ {
+  "id": "regional-222-corsola-211",
+  "baseDexId": 222,
+  "name": "Galar Corsola",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Ghost"
+  ],
+  "note": "Corsola Galarian",
+  "stats": {
+   "attack": 116,
+   "defense": 182,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "form-222-corsola-212",
+  "baseDexId": 222,
+  "name": "Corsola",
+  "kind": "form",
+  "types": [
+   "Ghost"
+  ],
+  "note": "Corsola Spring 2026",
+  "stats": {
+   "attack": 116,
+   "defense": 182,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "costume-225-delibird-213",
+  "baseDexId": 225,
+  "name": "Delibird",
+  "kind": "costume",
+  "types": [
+   "Ice",
+   "Flying"
+  ],
+  "note": "Delibird Winter 2020"
+ },
+ {
+  "id": "mega-227",
+  "baseDexId": 227,
+  "name": "Mega Skarmory",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-229",
+  "baseDexId": 229,
+  "name": "Mega Houndoom",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-243-raikou-218",
+  "baseDexId": 243,
+  "name": "Raikou",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Raikou S"
+ },
+ {
+  "id": "form-244-entei-219",
+  "baseDexId": 244,
+  "name": "Entei",
+  "kind": "form",
+  "types": [
+   "Fire"
+  ],
+  "note": "Entei S"
+ },
+ {
+  "id": "form-245-suicune-220",
+  "baseDexId": 245,
+  "name": "Suicune",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Suicune S"
+ },
+ {
+  "id": "mega-248",
+  "baseDexId": 248,
+  "name": "Mega Tyranitar",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-249-lugia-223",
+  "baseDexId": 249,
+  "name": "Lugia",
+  "kind": "form",
+  "types": [
+   "Psychic",
+   "Flying"
+  ],
+  "note": "Lugia S"
+ },
+ {
+  "id": "form-250-ho_oh-224",
+  "baseDexId": 250,
+  "name": "Ho-Oh",
+  "kind": "form",
+  "types": [
+   "Fire",
+   "Flying"
+  ],
+  "note": "Ho Oh S"
+ },
+ {
+  "id": "mega-254",
+  "baseDexId": 254,
+  "name": "Mega Sceptile",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-257",
+  "baseDexId": 257,
+  "name": "Mega Blaziken",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-260",
+  "baseDexId": 260,
+  "name": "Mega Swampert",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "regional-263-zigzagoon-231",
+  "baseDexId": 263,
+  "name": "Galar Zigzagoon",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Dark",
+   "Normal"
+  ],
+  "note": "Zigzagoon Galarian"
+ },
+ {
+  "id": "regional-264-linoone-232",
+  "baseDexId": 264,
+  "name": "Galar Linoone",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Dark",
+   "Normal"
+  ],
+  "note": "Linoone Galarian"
+ },
+ {
+  "id": "mega-282",
+  "baseDexId": 282,
+  "name": "Mega Gardevoir",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-302",
+  "baseDexId": 302,
+  "name": "Mega Sableye",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "costume-302-sableye-237",
+  "baseDexId": 302,
+  "name": "Sableye",
+  "kind": "costume",
+  "types": [
+   "Dark",
+   "Ghost"
+  ],
+  "note": "Sableye Costume 2020"
+ },
+ {
+  "id": "mega-303",
+  "baseDexId": 303,
+  "name": "Mega Mawile",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-306",
+  "baseDexId": 306,
+  "name": "Mega Aggron",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-308",
+  "baseDexId": 308,
+  "name": "Mega Medicham",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-310",
+  "baseDexId": 310,
+  "name": "Mega Manectric",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-319",
+  "baseDexId": 319,
+  "name": "Mega Sharpedo",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-323",
+  "baseDexId": 323,
+  "name": "Mega Camerupt",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-327-spinda-251",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 00"
+ },
+ {
+  "id": "form-327-spinda-252",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 01"
+ },
+ {
+  "id": "form-327-spinda-253",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 02"
+ },
+ {
+  "id": "form-327-spinda-254",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 03"
+ },
+ {
+  "id": "form-327-spinda-255",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 04"
+ },
+ {
+  "id": "form-327-spinda-256",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 05"
+ },
+ {
+  "id": "form-327-spinda-257",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 06"
+ },
+ {
+  "id": "form-327-spinda-258",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 07"
+ },
+ {
+  "id": "form-327-spinda-259",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 08"
+ },
+ {
+  "id": "form-327-spinda-260",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 09"
+ },
+ {
+  "id": "form-327-spinda-261",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 10"
+ },
+ {
+  "id": "form-327-spinda-262",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 11"
+ },
+ {
+  "id": "form-327-spinda-263",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 12"
+ },
+ {
+  "id": "form-327-spinda-264",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 13"
+ },
+ {
+  "id": "form-327-spinda-265",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 14"
+ },
+ {
+  "id": "form-327-spinda-266",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 15"
+ },
+ {
+  "id": "form-327-spinda-267",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 16"
+ },
+ {
+  "id": "form-327-spinda-268",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 17"
+ },
+ {
+  "id": "form-327-spinda-269",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 18"
+ },
+ {
+  "id": "form-327-spinda-270",
+  "baseDexId": 327,
+  "name": "Spinda",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Spinda 19"
+ },
+ {
+  "id": "mega-334",
+  "baseDexId": 334,
+  "name": "Mega Altaria",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-351-castform-273",
+  "baseDexId": 351,
+  "name": "Castform",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Castform Rainy"
+ },
+ {
+  "id": "form-351-castform-274",
+  "baseDexId": 351,
+  "name": "Castform",
+  "kind": "form",
+  "types": [
+   "Ice"
+  ],
+  "note": "Castform Snowy"
+ },
+ {
+  "id": "form-351-castform-275",
+  "baseDexId": 351,
+  "name": "Castform",
+  "kind": "form",
+  "types": [
+   "Fire"
+  ],
+  "note": "Castform Sunny"
+ },
+ {
+  "id": "mega-354",
+  "baseDexId": 354,
+  "name": "Mega Banette",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-359",
+  "baseDexId": 359,
+  "name": "Mega Absol",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-362",
+  "baseDexId": 362,
+  "name": "Mega Glalie",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-373",
+  "baseDexId": 373,
+  "name": "Mega Salamence",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-376",
+  "baseDexId": 376,
+  "name": "Mega Metagross",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-380",
+  "baseDexId": 380,
+  "name": "Mega Latias",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-380-latias-289",
+  "baseDexId": 380,
+  "name": "Latias",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Psychic"
+  ],
+  "note": "Latias S"
+ },
+ {
+  "id": "mega-381",
+  "baseDexId": 381,
+  "name": "Mega Latios",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-381-latios-293",
+  "baseDexId": 381,
+  "name": "Latios",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Psychic"
+  ],
+  "note": "Latios S"
+ },
+ {
+  "id": "primal-382",
+  "baseDexId": 382,
+  "name": "Primal Kyogre",
+  "kind": "form",
+  "note": "Primal Reversion"
+ },
+ {
+  "id": "primal-383",
+  "baseDexId": 383,
+  "name": "Primal Groudon",
+  "kind": "form",
+  "note": "Primal Reversion"
+ },
+ {
+  "id": "mega-384",
+  "baseDexId": 384,
+  "name": "Mega Rayquaza",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-386-deoxys-300",
+  "baseDexId": 386,
+  "name": "Deoxys",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Deoxys Attack",
+  "stats": {
+   "attack": 414,
+   "defense": 46,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "form-386-deoxys-301",
+  "baseDexId": 386,
+  "name": "Deoxys",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Deoxys Defense",
+  "stats": {
+   "attack": 144,
+   "defense": 330,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "form-386-deoxys-302",
+  "baseDexId": 386,
+  "name": "Deoxys",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Deoxys Speed",
+  "stats": {
+   "attack": 230,
+   "defense": 218,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "form-412-burmy-303",
+  "baseDexId": 412,
+  "name": "Burmy",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Burmy Plant"
+ },
+ {
+  "id": "form-412-burmy-304",
+  "baseDexId": 412,
+  "name": "Burmy",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Burmy Sandy"
+ },
+ {
+  "id": "form-412-burmy-305",
+  "baseDexId": 412,
+  "name": "Burmy",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Burmy Trash"
+ },
+ {
+  "id": "form-413-wormadam-306",
+  "baseDexId": 413,
+  "name": "Wormadam",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Grass"
+  ],
+  "note": "Wormadam Plant"
+ },
+ {
+  "id": "form-413-wormadam-307",
+  "baseDexId": 413,
+  "name": "Wormadam",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Ground"
+  ],
+  "note": "Wormadam Sandy"
+ },
+ {
+  "id": "form-413-wormadam-308",
+  "baseDexId": 413,
+  "name": "Wormadam",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Steel"
+  ],
+  "note": "Wormadam Trash",
+  "stats": {
+   "attack": 127,
+   "defense": 175,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "form-421-cherrim-309",
+  "baseDexId": 421,
+  "name": "Cherrim",
+  "kind": "form",
+  "types": [
+   "Grass"
+  ],
+  "note": "Cherrim Overcast"
+ },
+ {
+  "id": "form-421-cherrim-310",
+  "baseDexId": 421,
+  "name": "Cherrim",
+  "kind": "form",
+  "types": [
+   "Grass"
+  ],
+  "note": "Cherrim Sunny"
+ },
+ {
+  "id": "form-422-shellos-311",
+  "baseDexId": 422,
+  "name": "Shellos",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Shellos East Sea"
+ },
+ {
+  "id": "form-422-shellos-312",
+  "baseDexId": 422,
+  "name": "Shellos",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Shellos West Sea"
+ },
+ {
+  "id": "form-423-gastrodon-313",
+  "baseDexId": 423,
+  "name": "Gastrodon",
+  "kind": "form",
+  "types": [
+   "Water",
+   "Ground"
+  ],
+  "note": "Gastrodon East Sea"
+ },
+ {
+  "id": "form-423-gastrodon-314",
+  "baseDexId": 423,
+  "name": "Gastrodon",
+  "kind": "form",
+  "types": [
+   "Water",
+   "Ground"
+  ],
+  "note": "Gastrodon West Sea"
+ },
+ {
+  "id": "mega-428",
+  "baseDexId": 428,
+  "name": "Mega Lopunny",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-445",
+  "baseDexId": 445,
+  "name": "Mega Garchomp",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-448",
+  "baseDexId": 448,
+  "name": "Mega Lucario",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-460",
+  "baseDexId": 460,
+  "name": "Mega Abomasnow",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-475",
+  "baseDexId": 475,
+  "name": "Mega Gallade",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-479-rotom-325",
+  "baseDexId": 479,
+  "name": "Rotom",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Flying"
+  ],
+  "note": "Rotom Fan",
+  "stats": {
+   "attack": 204,
+   "defense": 219,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "form-479-rotom-326",
+  "baseDexId": 479,
+  "name": "Rotom",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Ice"
+  ],
+  "note": "Rotom Frost",
+  "stats": {
+   "attack": 204,
+   "defense": 219,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "form-479-rotom-327",
+  "baseDexId": 479,
+  "name": "Rotom",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Fire"
+  ],
+  "note": "Rotom Heat",
+  "stats": {
+   "attack": 204,
+   "defense": 219,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "form-479-rotom-328",
+  "baseDexId": 479,
+  "name": "Rotom",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Grass"
+  ],
+  "note": "Rotom Mow",
+  "stats": {
+   "attack": 204,
+   "defense": 219,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "form-479-rotom-329",
+  "baseDexId": 479,
+  "name": "Rotom",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Water"
+  ],
+  "note": "Rotom Wash",
+  "stats": {
+   "attack": 204,
+   "defense": 219,
+   "stamina": 137
+  }
+ },
+ {
+  "id": "form-483-dialga-330",
+  "baseDexId": 483,
+  "name": "Dialga",
+  "kind": "form",
+  "types": [
+   "Steel",
+   "Dragon"
+  ],
+  "note": "Dialga Origin",
+  "stats": {
+   "attack": 270,
+   "defense": 225,
+   "stamina": 205
+  }
+ },
+ {
+  "id": "form-484-palkia-331",
+  "baseDexId": 484,
+  "name": "Palkia",
+  "kind": "form",
+  "types": [
+   "Water",
+   "Dragon"
+  ],
+  "note": "Palkia Origin",
+  "stats": {
+   "attack": 286,
+   "defense": 223,
+   "stamina": 189
+  }
+ },
+ {
+  "id": "form-487-giratina-332",
+  "baseDexId": 487,
+  "name": "Giratina",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Dragon"
+  ],
+  "note": "Giratina Altered"
+ },
+ {
+  "id": "form-487-giratina-333",
+  "baseDexId": 487,
+  "name": "Giratina",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Dragon"
+  ],
+  "note": "Giratina Origin",
+  "stats": {
+   "attack": 225,
+   "defense": 187,
+   "stamina": 284
+  }
+ },
+ {
+  "id": "form-492-shaymin-334",
+  "baseDexId": 492,
+  "name": "Shaymin",
+  "kind": "form",
+  "types": [
+   "Grass"
+  ],
+  "note": "Shaymin Land"
+ },
+ {
+  "id": "form-492-shaymin-335",
+  "baseDexId": 492,
+  "name": "Shaymin",
+  "kind": "form",
+  "types": [
+   "Grass",
+   "Flying"
+  ],
+  "note": "Shaymin Sky",
+  "stats": {
+   "attack": 261,
+   "defense": 166,
+   "stamina": 225
+  }
+ },
+ {
+  "id": "form-493-arceus-336",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Arceus Bug"
+ },
+ {
+  "id": "form-493-arceus-337",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Dark"
+  ],
+  "note": "Arceus Dark"
+ },
+ {
+  "id": "form-493-arceus-338",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Dragon"
+  ],
+  "note": "Arceus Dragon"
+ },
+ {
+  "id": "form-493-arceus-339",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Arceus Electric"
+ },
+ {
+  "id": "form-493-arceus-340",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Arceus Fairy"
+ },
+ {
+  "id": "form-493-arceus-341",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Fighting"
+  ],
+  "note": "Arceus Fighting"
+ },
+ {
+  "id": "form-493-arceus-342",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Fire"
+  ],
+  "note": "Arceus Fire"
+ },
+ {
+  "id": "form-493-arceus-343",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Flying"
+  ],
+  "note": "Arceus Flying"
+ },
+ {
+  "id": "form-493-arceus-344",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Ghost"
+  ],
+  "note": "Arceus Ghost"
+ },
+ {
+  "id": "form-493-arceus-345",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Grass"
+  ],
+  "note": "Arceus Grass"
+ },
+ {
+  "id": "form-493-arceus-346",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Ground"
+  ],
+  "note": "Arceus Ground"
+ },
+ {
+  "id": "form-493-arceus-347",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Ice"
+  ],
+  "note": "Arceus Ice"
+ },
+ {
+  "id": "form-493-arceus-348",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Poison"
+  ],
+  "note": "Arceus Poison"
+ },
+ {
+  "id": "form-493-arceus-349",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Arceus Psychic"
+ },
+ {
+  "id": "form-493-arceus-350",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Rock"
+  ],
+  "note": "Arceus Rock"
+ },
+ {
+  "id": "form-493-arceus-351",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Steel"
+  ],
+  "note": "Arceus Steel"
+ },
+ {
+  "id": "form-493-arceus-352",
+  "baseDexId": 493,
+  "name": "Arceus",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Arceus Water"
+ },
+ {
+  "id": "regional-503-samurott-353",
+  "baseDexId": 503,
+  "name": "Hisui Samurott",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Water",
+   "Dark"
+  ],
+  "note": "Samurott Hisuian",
+  "stats": {
+   "attack": 218,
+   "defense": 152,
+   "stamina": 207
+  }
+ },
+ {
+  "id": "mega-531",
+  "baseDexId": 531,
+  "name": "Mega Audino",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "regional-549-lilligant-356",
+  "baseDexId": 549,
+  "name": "Hisui Lilligant",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Grass",
+   "Fighting"
+  ],
+  "note": "Lilligant Hisuian",
+  "stats": {
+   "attack": 208,
+   "defense": 159,
+   "stamina": 172
+  }
+ },
+ {
+  "id": "form-550-basculin-357",
+  "baseDexId": 550,
+  "name": "Basculin",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Basculin Blue Striped"
+ },
+ {
+  "id": "form-550-basculin-358",
+  "baseDexId": 550,
+  "name": "Basculin",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Basculin Red Striped"
+ },
+ {
+  "id": "form-550-basculin-359",
+  "baseDexId": 550,
+  "name": "Basculin",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Basculin White Striped"
+ },
+ {
+  "id": "regional-554-darumaka-360",
+  "baseDexId": 554,
+  "name": "Galar Darumaka",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Ice"
+  ],
+  "note": "Darumaka Galarian"
+ },
+ {
+  "id": "regional-555-darmanitan-361",
+  "baseDexId": 555,
+  "name": "Galar Darmanitan",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Ice"
+  ],
+  "note": "Darmanitan Galarian Standard"
+ },
+ {
+  "id": "regional-555-darmanitan-362",
+  "baseDexId": 555,
+  "name": "Galar Darmanitan",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Ice",
+   "Fire"
+  ],
+  "note": "Darmanitan Galarian Zen",
+  "stats": {
+   "attack": 323,
+   "defense": 123,
+   "stamina": 233
+  }
+ },
+ {
+  "id": "form-555-darmanitan-363",
+  "baseDexId": 555,
+  "name": "Darmanitan",
+  "kind": "form",
+  "types": [
+   "Fire"
+  ],
+  "note": "Darmanitan Standard"
+ },
+ {
+  "id": "form-555-darmanitan-364",
+  "baseDexId": 555,
+  "name": "Darmanitan",
+  "kind": "form",
+  "types": [
+   "Fire",
+   "Psychic"
+  ],
+  "note": "Darmanitan Zen",
+  "stats": {
+   "attack": 243,
+   "defense": 202,
+   "stamina": 233
+  }
+ },
+ {
+  "id": "regional-562-yamask-365",
+  "baseDexId": 562,
+  "name": "Galar Yamask",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Ground",
+   "Ghost"
+  ],
+  "note": "Yamask Galarian"
+ },
+ {
+  "id": "regional-570-zorua-366",
+  "baseDexId": 570,
+  "name": "Hisui Zorua",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Normal",
+   "Ghost"
+  ],
+  "note": "Zorua Hisuian",
+  "stats": {
+   "attack": 162,
+   "defense": 79,
+   "stamina": 111
+  }
+ },
+ {
+  "id": "regional-571-zoroark-367",
+  "baseDexId": 571,
+  "name": "Hisui Zoroark",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Normal",
+   "Ghost"
+  ],
+  "note": "Zoroark Hisuian",
+  "stats": {
+   "attack": 261,
+   "defense": 128,
+   "stamina": 146
+  }
+ },
+ {
+  "id": "form-585-deerling-368",
+  "baseDexId": 585,
+  "name": "Deerling",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Grass"
+  ],
+  "note": "Deerling Autumn"
+ },
+ {
+  "id": "form-585-deerling-369",
+  "baseDexId": 585,
+  "name": "Deerling",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Grass"
+  ],
+  "note": "Deerling Spring"
+ },
+ {
+  "id": "form-585-deerling-370",
+  "baseDexId": 585,
+  "name": "Deerling",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Grass"
+  ],
+  "note": "Deerling Summer"
+ },
+ {
+  "id": "form-585-deerling-371",
+  "baseDexId": 585,
+  "name": "Deerling",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Grass"
+  ],
+  "note": "Deerling Winter"
+ },
+ {
+  "id": "form-586-sawsbuck-372",
+  "baseDexId": 586,
+  "name": "Sawsbuck",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Grass"
+  ],
+  "note": "Sawsbuck Autumn"
+ },
+ {
+  "id": "form-586-sawsbuck-373",
+  "baseDexId": 586,
+  "name": "Sawsbuck",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Grass"
+  ],
+  "note": "Sawsbuck Spring"
+ },
+ {
+  "id": "form-586-sawsbuck-374",
+  "baseDexId": 586,
+  "name": "Sawsbuck",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Grass"
+  ],
+  "note": "Sawsbuck Summer"
+ },
+ {
+  "id": "form-586-sawsbuck-375",
+  "baseDexId": 586,
+  "name": "Sawsbuck",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Grass"
+  ],
+  "note": "Sawsbuck Winter"
+ },
+ {
+  "id": "form-592-frillish-376",
+  "baseDexId": 592,
+  "name": "Frillish",
+  "kind": "form",
+  "types": [
+   "Water",
+   "Ghost"
+  ],
+  "note": "Frillish Female"
+ },
+ {
+  "id": "form-593-jellicent-377",
+  "baseDexId": 593,
+  "name": "Jellicent",
+  "kind": "form",
+  "types": [
+   "Water",
+   "Ghost"
+  ],
+  "note": "Jellicent Female"
+ },
+ {
+  "id": "costume-613-cubchoo-378",
+  "baseDexId": 613,
+  "name": "Cubchoo",
+  "kind": "costume",
+  "types": [
+   "Ice"
+  ],
+  "note": "Cubchoo Winter 2020"
+ },
+ {
+  "id": "costume-614-beartic-379",
+  "baseDexId": 614,
+  "name": "Beartic",
+  "kind": "costume",
+  "types": [
+   "Ice"
+  ],
+  "note": "Beartic Winter 2020"
+ },
+ {
+  "id": "regional-618-stunfisk-380",
+  "baseDexId": 618,
+  "name": "Galar Stunfisk",
+  "kind": "regional",
+  "region": "Galar",
+  "types": [
+   "Ground",
+   "Steel"
+  ],
+  "note": "Stunfisk Galarian"
+ },
+ {
+  "id": "regional-628-braviary-381",
+  "baseDexId": 628,
+  "name": "Hisui Braviary",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Psychic",
+   "Flying"
+  ],
+  "note": "Braviary Hisuian",
+  "stats": {
+   "attack": 213,
+   "defense": 137,
+   "stamina": 242
+  }
+ },
+ {
+  "id": "form-641-tornadus-382",
+  "baseDexId": 641,
+  "name": "Tornadus",
+  "kind": "form",
+  "types": [
+   "Flying"
+  ],
+  "note": "Tornadus Incarnate"
+ },
+ {
+  "id": "form-641-tornadus-383",
+  "baseDexId": 641,
+  "name": "Tornadus",
+  "kind": "form",
+  "types": [
+   "Flying"
+  ],
+  "note": "Tornadus Therian",
+  "stats": {
+   "attack": 238,
+   "defense": 189,
+   "stamina": 188
+  }
+ },
+ {
+  "id": "form-642-thundurus-384",
+  "baseDexId": 642,
+  "name": "Thundurus",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Flying"
+  ],
+  "note": "Thundurus Incarnate"
+ },
+ {
+  "id": "form-642-thundurus-385",
+  "baseDexId": 642,
+  "name": "Thundurus",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Flying"
+  ],
+  "note": "Thundurus Therian",
+  "stats": {
+   "attack": 295,
+   "defense": 161,
+   "stamina": 188
+  }
+ },
+ {
+  "id": "form-645-landorus-386",
+  "baseDexId": 645,
+  "name": "Landorus",
+  "kind": "form",
+  "types": [
+   "Ground",
+   "Flying"
+  ],
+  "note": "Landorus Incarnate"
+ },
+ {
+  "id": "form-645-landorus-387",
+  "baseDexId": 645,
+  "name": "Landorus",
+  "kind": "form",
+  "types": [
+   "Ground",
+   "Flying"
+  ],
+  "note": "Landorus Therian",
+  "stats": {
+   "attack": 289,
+   "defense": 179,
+   "stamina": 205
+  }
+ },
+ {
+  "id": "form-646-kyurem-388",
+  "baseDexId": 646,
+  "name": "Kyurem",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Ice"
+  ],
+  "note": "Kyurem Black",
+  "stats": {
+   "attack": 310,
+   "defense": 183,
+   "stamina": 245
+  }
+ },
+ {
+  "id": "form-646-kyurem-389",
+  "baseDexId": 646,
+  "name": "Kyurem",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Ice"
+  ],
+  "note": "Kyurem White",
+  "stats": {
+   "attack": 310,
+   "defense": 183,
+   "stamina": 245
+  }
+ },
+ {
+  "id": "form-647-keldeo-390",
+  "baseDexId": 647,
+  "name": "Keldeo",
+  "kind": "form",
+  "types": [
+   "Water",
+   "Fighting"
+  ],
+  "note": "Keldeo Ordinary"
+ },
+ {
+  "id": "form-647-keldeo-391",
+  "baseDexId": 647,
+  "name": "Keldeo",
+  "kind": "form",
+  "types": [
+   "Water",
+   "Fighting"
+  ],
+  "note": "Keldeo Resolute"
+ },
+ {
+  "id": "form-648-meloetta-392",
+  "baseDexId": 648,
+  "name": "Meloetta",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Psychic"
+  ],
+  "note": "Meloetta Aria"
+ },
+ {
+  "id": "form-648-meloetta-393",
+  "baseDexId": 648,
+  "name": "Meloetta",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Fighting"
+  ],
+  "note": "Meloetta Pirouette",
+  "stats": {
+   "attack": 269,
+   "defense": 188,
+   "stamina": 225
+  }
+ },
+ {
+  "id": "form-649-genesect-394",
+  "baseDexId": 649,
+  "name": "Genesect",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Steel"
+  ],
+  "note": "Genesect Burn"
+ },
+ {
+  "id": "form-649-genesect-395",
+  "baseDexId": 649,
+  "name": "Genesect",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Steel"
+  ],
+  "note": "Genesect Chill"
+ },
+ {
+  "id": "form-649-genesect-396",
+  "baseDexId": 649,
+  "name": "Genesect",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Steel"
+  ],
+  "note": "Genesect Douse"
+ },
+ {
+  "id": "form-649-genesect-397",
+  "baseDexId": 649,
+  "name": "Genesect",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Steel"
+  ],
+  "note": "Genesect Shock"
+ },
+ {
+  "id": "mega-652",
+  "baseDexId": 652,
+  "name": "Mega Chesnaught",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-655",
+  "baseDexId": 655,
+  "name": "Mega Delphox",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "mega-658",
+  "baseDexId": 658,
+  "name": "Mega Greninja",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-664-scatterbug-404",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Archipelago"
+ },
+ {
+  "id": "form-664-scatterbug-405",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Continental"
+ },
+ {
+  "id": "form-664-scatterbug-406",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Elegant"
+ },
+ {
+  "id": "form-664-scatterbug-407",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Fancy"
+ },
+ {
+  "id": "form-664-scatterbug-408",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Garden"
+ },
+ {
+  "id": "form-664-scatterbug-409",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug High Plains"
+ },
+ {
+  "id": "form-664-scatterbug-410",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Icy Snow"
+ },
+ {
+  "id": "form-664-scatterbug-411",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Jungle"
+ },
+ {
+  "id": "form-664-scatterbug-412",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Marine"
+ },
+ {
+  "id": "form-664-scatterbug-413",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Meadow"
+ },
+ {
+  "id": "form-664-scatterbug-414",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Modern"
+ },
+ {
+  "id": "form-664-scatterbug-415",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Monsoon"
+ },
+ {
+  "id": "form-664-scatterbug-416",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Ocean"
+ },
+ {
+  "id": "form-664-scatterbug-417",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Pokeball"
+ },
+ {
+  "id": "form-664-scatterbug-418",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Polar"
+ },
+ {
+  "id": "form-664-scatterbug-419",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug River"
+ },
+ {
+  "id": "form-664-scatterbug-420",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Sandstorm"
+ },
+ {
+  "id": "form-664-scatterbug-421",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Savanna"
+ },
+ {
+  "id": "form-664-scatterbug-422",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Sun"
+ },
+ {
+  "id": "form-664-scatterbug-423",
+  "baseDexId": 664,
+  "name": "Scatterbug",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Scatterbug Tundra"
+ },
+ {
+  "id": "form-665-spewpa-424",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Archipelago"
+ },
+ {
+  "id": "form-665-spewpa-425",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Continental"
+ },
+ {
+  "id": "form-665-spewpa-426",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Elegant"
+ },
+ {
+  "id": "form-665-spewpa-427",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Fancy"
+ },
+ {
+  "id": "form-665-spewpa-428",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Garden"
+ },
+ {
+  "id": "form-665-spewpa-429",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa High Plains"
+ },
+ {
+  "id": "form-665-spewpa-430",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Icy Snow"
+ },
+ {
+  "id": "form-665-spewpa-431",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Jungle"
+ },
+ {
+  "id": "form-665-spewpa-432",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Marine"
+ },
+ {
+  "id": "form-665-spewpa-433",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Meadow"
+ },
+ {
+  "id": "form-665-spewpa-434",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Modern"
+ },
+ {
+  "id": "form-665-spewpa-435",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Monsoon"
+ },
+ {
+  "id": "form-665-spewpa-436",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Ocean"
+ },
+ {
+  "id": "form-665-spewpa-437",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Pokeball"
+ },
+ {
+  "id": "form-665-spewpa-438",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Polar"
+ },
+ {
+  "id": "form-665-spewpa-439",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa River"
+ },
+ {
+  "id": "form-665-spewpa-440",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Sandstorm"
+ },
+ {
+  "id": "form-665-spewpa-441",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Savanna"
+ },
+ {
+  "id": "form-665-spewpa-442",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Sun"
+ },
+ {
+  "id": "form-665-spewpa-443",
+  "baseDexId": 665,
+  "name": "Spewpa",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Spewpa Tundra"
+ },
+ {
+  "id": "form-666-vivillon-444",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Archipelago"
+ },
+ {
+  "id": "form-666-vivillon-445",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Continental"
+ },
+ {
+  "id": "form-666-vivillon-446",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Elegant"
+ },
+ {
+  "id": "form-666-vivillon-447",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Fancy"
+ },
+ {
+  "id": "form-666-vivillon-448",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Garden"
+ },
+ {
+  "id": "form-666-vivillon-449",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon High Plains"
+ },
+ {
+  "id": "form-666-vivillon-450",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Icy Snow"
+ },
+ {
+  "id": "form-666-vivillon-451",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Jungle"
+ },
+ {
+  "id": "form-666-vivillon-452",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Marine"
+ },
+ {
+  "id": "form-666-vivillon-453",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Meadow"
+ },
+ {
+  "id": "form-666-vivillon-454",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Modern"
+ },
+ {
+  "id": "form-666-vivillon-455",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Monsoon"
+ },
+ {
+  "id": "form-666-vivillon-456",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Ocean"
+ },
+ {
+  "id": "form-666-vivillon-457",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Pokeball"
+ },
+ {
+  "id": "form-666-vivillon-458",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Polar"
+ },
+ {
+  "id": "form-666-vivillon-459",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon River"
+ },
+ {
+  "id": "form-666-vivillon-460",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Sandstorm"
+ },
+ {
+  "id": "form-666-vivillon-461",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Savanna"
+ },
+ {
+  "id": "form-666-vivillon-462",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Sun"
+ },
+ {
+  "id": "form-666-vivillon-463",
+  "baseDexId": 666,
+  "name": "Vivillon",
+  "kind": "form",
+  "types": [
+   "Bug",
+   "Flying"
+  ],
+  "note": "Vivillon Tundra"
+ },
+ {
+  "id": "form-668-pyroar-464",
+  "baseDexId": 668,
+  "name": "Pyroar",
+  "kind": "form",
+  "types": [
+   "Fire",
+   "Normal"
+  ],
+  "note": "Pyroar Female"
+ },
+ {
+  "id": "form-669-flabebe-465",
+  "baseDexId": 669,
+  "name": "Flabebe",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Flabebe Blue"
+ },
+ {
+  "id": "form-669-flabebe-466",
+  "baseDexId": 669,
+  "name": "Flabebe",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Flabebe Orange"
+ },
+ {
+  "id": "form-669-flabebe-467",
+  "baseDexId": 669,
+  "name": "Flabebe",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Flabebe Red"
+ },
+ {
+  "id": "form-669-flabebe-468",
+  "baseDexId": 669,
+  "name": "Flabebe",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Flabebe White"
+ },
+ {
+  "id": "form-669-flabebe-469",
+  "baseDexId": 669,
+  "name": "Flabebe",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Flabebe Yellow"
+ },
+ {
+  "id": "form-670-floette-470",
+  "baseDexId": 670,
+  "name": "Floette",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Floette Blue"
+ },
+ {
+  "id": "form-670-floette-471",
+  "baseDexId": 670,
+  "name": "Floette",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Floette Orange"
+ },
+ {
+  "id": "form-670-floette-472",
+  "baseDexId": 670,
+  "name": "Floette",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Floette Red"
+ },
+ {
+  "id": "form-670-floette-473",
+  "baseDexId": 670,
+  "name": "Floette",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Floette White"
+ },
+ {
+  "id": "form-670-floette-474",
+  "baseDexId": 670,
+  "name": "Floette",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Floette Yellow"
+ },
+ {
+  "id": "form-671-florges-475",
+  "baseDexId": 671,
+  "name": "Florges",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Florges Blue"
+ },
+ {
+  "id": "form-671-florges-476",
+  "baseDexId": 671,
+  "name": "Florges",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Florges Orange"
+ },
+ {
+  "id": "form-671-florges-477",
+  "baseDexId": 671,
+  "name": "Florges",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Florges Red"
+ },
+ {
+  "id": "form-671-florges-478",
+  "baseDexId": 671,
+  "name": "Florges",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Florges White"
+ },
+ {
+  "id": "form-671-florges-479",
+  "baseDexId": 671,
+  "name": "Florges",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Florges Yellow"
+ },
+ {
+  "id": "form-676-furfrou-480",
+  "baseDexId": 676,
+  "name": "Furfrou",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Furfrou Dandy"
+ },
+ {
+  "id": "form-676-furfrou-481",
+  "baseDexId": 676,
+  "name": "Furfrou",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Furfrou Debutante"
+ },
+ {
+  "id": "form-676-furfrou-482",
+  "baseDexId": 676,
+  "name": "Furfrou",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Furfrou Diamond"
+ },
+ {
+  "id": "form-676-furfrou-483",
+  "baseDexId": 676,
+  "name": "Furfrou",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Furfrou Heart"
+ },
+ {
+  "id": "form-676-furfrou-484",
+  "baseDexId": 676,
+  "name": "Furfrou",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Furfrou Kabuki"
+ },
+ {
+  "id": "form-676-furfrou-485",
+  "baseDexId": 676,
+  "name": "Furfrou",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Furfrou La Reine"
+ },
+ {
+  "id": "form-676-furfrou-486",
+  "baseDexId": 676,
+  "name": "Furfrou",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Furfrou Matron"
+ },
+ {
+  "id": "form-676-furfrou-487",
+  "baseDexId": 676,
+  "name": "Furfrou",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Furfrou Natural"
+ },
+ {
+  "id": "form-676-furfrou-488",
+  "baseDexId": 676,
+  "name": "Furfrou",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Furfrou Pharaoh"
+ },
+ {
+  "id": "form-676-furfrou-489",
+  "baseDexId": 676,
+  "name": "Furfrou",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Furfrou Star"
+ },
+ {
+  "id": "form-678-meowstic-490",
+  "baseDexId": 678,
+  "name": "Meowstic",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Meowstic Female"
+ },
+ {
+  "id": "form-681-aegislash-491",
+  "baseDexId": 681,
+  "name": "Aegislash",
+  "kind": "form",
+  "types": [
+   "Steel",
+   "Ghost"
+  ],
+  "note": "Aegislash Blade",
+  "stats": {
+   "attack": 272,
+   "defense": 97,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "form-681-aegislash-492",
+  "baseDexId": 681,
+  "name": "Aegislash",
+  "kind": "form",
+  "types": [
+   "Steel",
+   "Ghost"
+  ],
+  "note": "Aegislash Shield"
+ },
+ {
+  "id": "mega-687",
+  "baseDexId": 687,
+  "name": "Mega Malamar",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-710-pumpkaboo-495",
+  "baseDexId": 710,
+  "name": "Pumpkaboo",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Grass"
+  ],
+  "note": "Pumpkaboo Average",
+  "stats": {
+   "attack": 121,
+   "defense": 123,
+   "stamina": 135
+  }
+ },
+ {
+  "id": "form-710-pumpkaboo-496",
+  "baseDexId": 710,
+  "name": "Pumpkaboo",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Grass"
+  ],
+  "note": "Pumpkaboo Large",
+  "stats": {
+   "attack": 120,
+   "defense": 122,
+   "stamina": 144
+  }
+ },
+ {
+  "id": "form-710-pumpkaboo-497",
+  "baseDexId": 710,
+  "name": "Pumpkaboo",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Grass"
+  ],
+  "note": "Pumpkaboo Small"
+ },
+ {
+  "id": "form-710-pumpkaboo-498",
+  "baseDexId": 710,
+  "name": "Pumpkaboo",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Grass"
+  ],
+  "note": "Pumpkaboo Super",
+  "stats": {
+   "attack": 118,
+   "defense": 120,
+   "stamina": 153
+  }
+ },
+ {
+  "id": "form-711-gourgeist-499",
+  "baseDexId": 711,
+  "name": "Gourgeist",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Grass"
+  ],
+  "note": "Gourgeist Average",
+  "stats": {
+   "attack": 175,
+   "defense": 213,
+   "stamina": 163
+  }
+ },
+ {
+  "id": "form-711-gourgeist-500",
+  "baseDexId": 711,
+  "name": "Gourgeist",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Grass"
+  ],
+  "note": "Gourgeist Large",
+  "stats": {
+   "attack": 179,
+   "defense": 206,
+   "stamina": 181
+  }
+ },
+ {
+  "id": "form-711-gourgeist-501",
+  "baseDexId": 711,
+  "name": "Gourgeist",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Grass"
+  ],
+  "note": "Gourgeist Small"
+ },
+ {
+  "id": "form-711-gourgeist-502",
+  "baseDexId": 711,
+  "name": "Gourgeist",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Grass"
+  ],
+  "note": "Gourgeist Super",
+  "stats": {
+   "attack": 182,
+   "defense": 200,
+   "stamina": 198
+  }
+ },
+ {
+  "id": "regional-713-avalugg-503",
+  "baseDexId": 713,
+  "name": "Hisui Avalugg",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Ice",
+   "Rock"
+  ],
+  "note": "Avalugg Hisuian",
+  "stats": {
+   "attack": 214,
+   "defense": 238,
+   "stamina": 216
+  }
+ },
+ {
+  "id": "form-718-zygarde-504",
+  "baseDexId": 718,
+  "name": "Zygarde",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Ground"
+  ],
+  "note": "Zygarde Complete",
+  "stats": {
+   "attack": 184,
+   "defense": 207,
+   "stamina": 389
+  }
+ },
+ {
+  "id": "form-718-zygarde-505",
+  "baseDexId": 718,
+  "name": "Zygarde",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Ground"
+  ],
+  "note": "Zygarde Complete Fifty Percent"
+ },
+ {
+  "id": "form-718-zygarde-506",
+  "baseDexId": 718,
+  "name": "Zygarde",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Ground"
+  ],
+  "note": "Zygarde Complete Ten Percent",
+  "stats": {
+   "attack": 205,
+   "defense": 173,
+   "stamina": 144
+  }
+ },
+ {
+  "id": "form-718-zygarde-507",
+  "baseDexId": 718,
+  "name": "Zygarde",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Ground"
+  ],
+  "note": "Zygarde Fifty Percent"
+ },
+ {
+  "id": "form-718-zygarde-508",
+  "baseDexId": 718,
+  "name": "Zygarde",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Ground"
+  ],
+  "note": "Zygarde Ten Percent",
+  "stats": {
+   "attack": 205,
+   "defense": 173,
+   "stamina": 144
+  }
+ },
+ {
+  "id": "mega-719",
+  "baseDexId": 719,
+  "name": "Mega Diancie",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "form-720-hoopa-511",
+  "baseDexId": 720,
+  "name": "Hoopa",
+  "kind": "form",
+  "types": [
+   "Psychic",
+   "Ghost"
+  ],
+  "note": "Hoopa Confined"
+ },
+ {
+  "id": "form-720-hoopa-512",
+  "baseDexId": 720,
+  "name": "Hoopa",
+  "kind": "form",
+  "types": [
+   "Psychic",
+   "Dark"
+  ],
+  "note": "Hoopa Unbound",
+  "stats": {
+   "attack": 311,
+   "defense": 191,
+   "stamina": 173
+  }
+ },
+ {
+  "id": "regional-724-decidueye-513",
+  "baseDexId": 724,
+  "name": "Hisui Decidueye",
+  "kind": "regional",
+  "region": "Hisui",
+  "types": [
+   "Grass",
+   "Fighting"
+  ],
+  "note": "Decidueye Hisuian",
+  "stats": {
+   "attack": 213,
+   "defense": 174,
+   "stamina": 204
+  }
+ },
+ {
+  "id": "costume-737-charjabug-514",
+  "baseDexId": 737,
+  "name": "Charjabug",
+  "kind": "costume",
+  "types": [
+   "Bug",
+   "Electric"
+  ],
+  "note": "Charjabug Winter 2025"
+ },
+ {
+  "id": "costume-738-vikavolt-515",
+  "baseDexId": 738,
+  "name": "Vikavolt",
+  "kind": "costume",
+  "types": [
+   "Bug",
+   "Electric"
+  ],
+  "note": "Vikavolt Winter 2025"
+ },
+ {
+  "id": "form-741-oricorio-516",
+  "baseDexId": 741,
+  "name": "Oricorio",
+  "kind": "form",
+  "types": [
+   "Fire",
+   "Flying"
+  ],
+  "note": "Oricorio Baile"
+ },
+ {
+  "id": "form-741-oricorio-517",
+  "baseDexId": 741,
+  "name": "Oricorio",
+  "kind": "form",
+  "types": [
+   "Psychic",
+   "Flying"
+  ],
+  "note": "Oricorio Pau"
+ },
+ {
+  "id": "form-741-oricorio-518",
+  "baseDexId": 741,
+  "name": "Oricorio",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Flying"
+  ],
+  "note": "Oricorio Pompom"
+ },
+ {
+  "id": "form-741-oricorio-519",
+  "baseDexId": 741,
+  "name": "Oricorio",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Flying"
+  ],
+  "note": "Oricorio Sensu"
+ },
+ {
+  "id": "form-744-rockruff-520",
+  "baseDexId": 744,
+  "name": "Rockruff",
+  "kind": "form",
+  "types": [
+   "Rock"
+  ],
+  "note": "Rockruff Dusk"
+ },
+ {
+  "id": "form-745-lycanroc-521",
+  "baseDexId": 745,
+  "name": "Lycanroc",
+  "kind": "form",
+  "types": [
+   "Rock"
+  ],
+  "note": "Lycanroc Dusk",
+  "stats": {
+   "attack": 234,
+   "defense": 139,
+   "stamina": 181
+  }
+ },
+ {
+  "id": "form-745-lycanroc-522",
+  "baseDexId": 745,
+  "name": "Lycanroc",
+  "kind": "form",
+  "types": [
+   "Rock"
+  ],
+  "note": "Lycanroc Midday"
+ },
+ {
+  "id": "form-745-lycanroc-523",
+  "baseDexId": 745,
+  "name": "Lycanroc",
+  "kind": "form",
+  "types": [
+   "Rock"
+  ],
+  "note": "Lycanroc Midnight",
+  "stats": {
+   "attack": 218,
+   "defense": 152,
+   "stamina": 198
+  }
+ },
+ {
+  "id": "form-746-wishiwashi-524",
+  "baseDexId": 746,
+  "name": "Wishiwashi",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Wishiwashi School",
+  "stats": {
+   "attack": 255,
+   "defense": 242,
+   "stamina": 128
+  }
+ },
+ {
+  "id": "form-746-wishiwashi-525",
+  "baseDexId": 746,
+  "name": "Wishiwashi",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Wishiwashi Solo"
+ },
+ {
+  "id": "costume-760-bewear-526",
+  "baseDexId": 760,
+  "name": "Bewear",
+  "kind": "costume",
+  "types": [
+   "Normal",
+   "Fighting"
+  ],
+  "note": "Bewear Wildarea 2025"
+ },
+ {
+  "id": "form-773-silvally-527",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Bug"
+  ],
+  "note": "Silvally Bug"
+ },
+ {
+  "id": "form-773-silvally-528",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Dark"
+  ],
+  "note": "Silvally Dark"
+ },
+ {
+  "id": "form-773-silvally-529",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Dragon"
+  ],
+  "note": "Silvally Dragon"
+ },
+ {
+  "id": "form-773-silvally-530",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Electric"
+  ],
+  "note": "Silvally Electric"
+ },
+ {
+  "id": "form-773-silvally-531",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Silvally Fairy"
+ },
+ {
+  "id": "form-773-silvally-532",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Fighting"
+  ],
+  "note": "Silvally Fighting"
+ },
+ {
+  "id": "form-773-silvally-533",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Fire"
+  ],
+  "note": "Silvally Fire"
+ },
+ {
+  "id": "form-773-silvally-534",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Flying"
+  ],
+  "note": "Silvally Flying"
+ },
+ {
+  "id": "form-773-silvally-535",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Ghost"
+  ],
+  "note": "Silvally Ghost"
+ },
+ {
+  "id": "form-773-silvally-536",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Grass"
+  ],
+  "note": "Silvally Grass"
+ },
+ {
+  "id": "form-773-silvally-537",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Ground"
+  ],
+  "note": "Silvally Ground"
+ },
+ {
+  "id": "form-773-silvally-538",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Ice"
+  ],
+  "note": "Silvally Ice"
+ },
+ {
+  "id": "form-773-silvally-539",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Poison"
+  ],
+  "note": "Silvally Poison"
+ },
+ {
+  "id": "form-773-silvally-540",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Psychic"
+  ],
+  "note": "Silvally Psychic"
+ },
+ {
+  "id": "form-773-silvally-541",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Rock"
+  ],
+  "note": "Silvally Rock"
+ },
+ {
+  "id": "form-773-silvally-542",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Steel"
+  ],
+  "note": "Silvally Steel"
+ },
+ {
+  "id": "form-773-silvally-543",
+  "baseDexId": 773,
+  "name": "Silvally",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Silvally Water"
+ },
+ {
+  "id": "form-774-minior-544",
+  "baseDexId": 774,
+  "name": "Minior",
+  "kind": "form",
+  "types": [
+   "Rock",
+   "Flying"
+  ],
+  "note": "Minior Blue",
+  "stats": {
+   "attack": 218,
+   "defense": 131,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "form-774-minior-545",
+  "baseDexId": 774,
+  "name": "Minior",
+  "kind": "form",
+  "types": [
+   "Rock",
+   "Flying"
+  ],
+  "note": "Minior Green",
+  "stats": {
+   "attack": 218,
+   "defense": 131,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "form-774-minior-546",
+  "baseDexId": 774,
+  "name": "Minior",
+  "kind": "form",
+  "types": [
+   "Rock",
+   "Flying"
+  ],
+  "note": "Minior Indigo",
+  "stats": {
+   "attack": 218,
+   "defense": 131,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "form-774-minior-547",
+  "baseDexId": 774,
+  "name": "Minior",
+  "kind": "form",
+  "types": [
+   "Rock",
+   "Flying"
+  ],
+  "note": "Minior Orange",
+  "stats": {
+   "attack": 218,
+   "defense": 131,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "form-774-minior-548",
+  "baseDexId": 774,
+  "name": "Minior",
+  "kind": "form",
+  "types": [
+   "Rock",
+   "Flying"
+  ],
+  "note": "Minior Red",
+  "stats": {
+   "attack": 218,
+   "defense": 131,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "form-774-minior-549",
+  "baseDexId": 774,
+  "name": "Minior",
+  "kind": "form",
+  "types": [
+   "Rock",
+   "Flying"
+  ],
+  "note": "Minior Violet",
+  "stats": {
+   "attack": 218,
+   "defense": 131,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "form-774-minior-550",
+  "baseDexId": 774,
+  "name": "Minior",
+  "kind": "form",
+  "types": [
+   "Rock",
+   "Flying"
+  ],
+  "note": "Minior Yellow",
+  "stats": {
+   "attack": 218,
+   "defense": 131,
+   "stamina": 155
+  }
+ },
+ {
+  "id": "form-778-mimikyu-551",
+  "baseDexId": 778,
+  "name": "Mimikyu",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Fairy"
+  ],
+  "note": "Mimikyu Busted"
+ },
+ {
+  "id": "form-778-mimikyu-552",
+  "baseDexId": 778,
+  "name": "Mimikyu",
+  "kind": "form",
+  "types": [
+   "Ghost",
+   "Fairy"
+  ],
+  "note": "Mimikyu Disguised"
+ },
+ {
+  "id": "form-800-necrozma-553",
+  "baseDexId": 800,
+  "name": "Necrozma",
+  "kind": "form",
+  "types": [
+   "Psychic",
+   "Ghost"
+  ],
+  "note": "Necrozma Dawn Wings",
+  "stats": {
+   "attack": 277,
+   "defense": 220,
+   "stamina": 200
+  }
+ },
+ {
+  "id": "form-800-necrozma-554",
+  "baseDexId": 800,
+  "name": "Necrozma",
+  "kind": "form",
+  "types": [
+   "Psychic",
+   "Steel"
+  ],
+  "note": "Necrozma Dusk Mane",
+  "stats": {
+   "attack": 277,
+   "defense": 220,
+   "stamina": 200
+  }
+ },
+ {
+  "id": "form-800-necrozma-555",
+  "baseDexId": 800,
+  "name": "Necrozma",
+  "kind": "form",
+  "types": [
+   "Psychic",
+   "Dragon"
+  ],
+  "note": "Necrozma Ultra",
+  "stats": {
+   "attack": 337,
+   "defense": 196,
+   "stamina": 200
+  }
+ },
+ {
+  "id": "form-801-magearna-556",
+  "baseDexId": 801,
+  "name": "Magearna",
+  "kind": "form",
+  "types": [
+   "Steel",
+   "Fairy"
+  ],
+  "note": "Magearna Original Color"
+ },
+ {
+  "id": "form-845-cramorant-557",
+  "baseDexId": 845,
+  "name": "Cramorant",
+  "kind": "form",
+  "types": [
+   "Flying",
+   "Water"
+  ],
+  "note": "Cramorant Gorging"
+ },
+ {
+  "id": "form-845-cramorant-558",
+  "baseDexId": 845,
+  "name": "Cramorant",
+  "kind": "form",
+  "types": [
+   "Flying",
+   "Water"
+  ],
+  "note": "Cramorant Gulping"
+ },
+ {
+  "id": "form-849-toxtricity-559",
+  "baseDexId": 849,
+  "name": "Toxtricity",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Poison"
+  ],
+  "note": "Toxtricity Amped"
+ },
+ {
+  "id": "form-849-toxtricity-560",
+  "baseDexId": 849,
+  "name": "Toxtricity",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Poison"
+  ],
+  "note": "Toxtricity Low Key"
+ },
+ {
+  "id": "form-854-sinistea-561",
+  "baseDexId": 854,
+  "name": "Sinistea",
+  "kind": "form",
+  "types": [
+   "Ghost"
+  ],
+  "note": "Sinistea Antique"
+ },
+ {
+  "id": "form-854-sinistea-562",
+  "baseDexId": 854,
+  "name": "Sinistea",
+  "kind": "form",
+  "types": [
+   "Ghost"
+  ],
+  "note": "Sinistea Phony"
+ },
+ {
+  "id": "form-855-polteageist-563",
+  "baseDexId": 855,
+  "name": "Polteageist",
+  "kind": "form",
+  "types": [
+   "Ghost"
+  ],
+  "note": "Polteageist Antique"
+ },
+ {
+  "id": "form-855-polteageist-564",
+  "baseDexId": 855,
+  "name": "Polteageist",
+  "kind": "form",
+  "types": [
+   "Ghost"
+  ],
+  "note": "Polteageist Phony"
+ },
+ {
+  "id": "mega-870",
+  "baseDexId": 870,
+  "name": "Mega Falinks",
+  "kind": "mega",
+  "note": "Requires Mega Energy"
+ },
+ {
+  "id": "costume-870-falinks-567",
+  "baseDexId": 870,
+  "name": "Falinks",
+  "kind": "costume",
+  "types": [
+   "Fighting"
+  ],
+  "note": "Falinks Gofest 2025 Train Conductor"
+ },
+ {
+  "id": "form-875-eiscue-569",
+  "baseDexId": 875,
+  "name": "Eiscue",
+  "kind": "form",
+  "types": [
+   "Ice"
+  ],
+  "note": "Eiscue Ice"
+ },
+ {
+  "id": "form-875-eiscue-570",
+  "baseDexId": 875,
+  "name": "Eiscue",
+  "kind": "form",
+  "types": [
+   "Ice"
+  ],
+  "note": "Eiscue Noice",
+  "stats": {
+   "attack": 173,
+   "defense": 139,
+   "stamina": 181
+  }
+ },
+ {
+  "id": "form-876-indeedee-571",
+  "baseDexId": 876,
+  "name": "Indeedee",
+  "kind": "form",
+  "types": [
+   "Psychic",
+   "Normal"
+  ],
+  "note": "Indeedee Female",
+  "stats": {
+   "attack": 184,
+   "defense": 184,
+   "stamina": 172
+  }
+ },
+ {
+  "id": "form-876-indeedee-572",
+  "baseDexId": 876,
+  "name": "Indeedee",
+  "kind": "form",
+  "types": [
+   "Psychic",
+   "Normal"
+  ],
+  "note": "Indeedee Male"
+ },
+ {
+  "id": "form-877-morpeko-573",
+  "baseDexId": 877,
+  "name": "Morpeko",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Dark"
+  ],
+  "note": "Morpeko Full Belly"
+ },
+ {
+  "id": "form-877-morpeko-574",
+  "baseDexId": 877,
+  "name": "Morpeko",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Dark"
+  ],
+  "note": "Morpeko Hangry"
+ },
+ {
+  "id": "form-888-zacian-575",
+  "baseDexId": 888,
+  "name": "Zacian",
+  "kind": "form",
+  "types": [
+   "Fairy",
+   "Steel"
+  ],
+  "note": "Zacian Crowned Sword",
+  "stats": {
+   "attack": 332,
+   "defense": 240,
+   "stamina": 192
+  }
+ },
+ {
+  "id": "form-888-zacian-576",
+  "baseDexId": 888,
+  "name": "Zacian",
+  "kind": "form",
+  "types": [
+   "Fairy"
+  ],
+  "note": "Zacian Hero"
+ },
+ {
+  "id": "form-889-zamazenta-577",
+  "baseDexId": 889,
+  "name": "Zamazenta",
+  "kind": "form",
+  "types": [
+   "Fighting",
+   "Steel"
+  ],
+  "note": "Zamazenta Crowned Shield",
+  "stats": {
+   "attack": 250,
+   "defense": 292,
+   "stamina": 192
+  }
+ },
+ {
+  "id": "form-889-zamazenta-578",
+  "baseDexId": 889,
+  "name": "Zamazenta",
+  "kind": "form",
+  "types": [
+   "Fighting"
+  ],
+  "note": "Zamazenta Hero"
+ },
+ {
+  "id": "form-890-eternatus-579",
+  "baseDexId": 890,
+  "name": "Eternatus",
+  "kind": "form",
+  "types": [
+   "Poison",
+   "Dragon"
+  ],
+  "note": "Eternatus Eternamax",
+  "stats": {
+   "attack": 251,
+   "defense": 505,
+   "stamina": 452
+  }
+ },
+ {
+  "id": "form-892-urshifu-580",
+  "baseDexId": 892,
+  "name": "Urshifu",
+  "kind": "form",
+  "types": [
+   "Fighting",
+   "Water"
+  ],
+  "note": "Urshifu Rapid Strike"
+ },
+ {
+  "id": "form-892-urshifu-581",
+  "baseDexId": 892,
+  "name": "Urshifu",
+  "kind": "form",
+  "types": [
+   "Fighting",
+   "Dark"
+  ],
+  "note": "Urshifu Single Strike"
+ },
+ {
+  "id": "form-898-calyrex-582",
+  "baseDexId": 898,
+  "name": "Calyrex",
+  "kind": "form",
+  "types": [
+   "Psychic",
+   "Ice"
+  ],
+  "note": "Calyrex Ice Rider",
+  "stats": {
+   "attack": 268,
+   "defense": 246,
+   "stamina": 205
+  }
+ },
+ {
+  "id": "form-905-enamorus-583",
+  "baseDexId": 905,
+  "name": "Enamorus",
+  "kind": "form",
+  "types": [
+   "Fairy",
+   "Flying"
+  ],
+  "note": "Enamorus Incarnate"
+ },
+ {
+  "id": "form-905-enamorus-584",
+  "baseDexId": 905,
+  "name": "Enamorus",
+  "kind": "form",
+  "types": [
+   "Fairy",
+   "Flying"
+  ],
+  "note": "Enamorus Therian",
+  "stats": {
+   "attack": 250,
+   "defense": 201,
+   "stamina": 179
+  }
+ },
+ {
+  "id": "form-916-oinkologne-585",
+  "baseDexId": 916,
+  "name": "Oinkologne",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Oinkologne Female",
+  "stats": {
+   "attack": 169,
+   "defense": 162,
+   "stamina": 251
+  }
+ },
+ {
+  "id": "form-925-maushold-586",
+  "baseDexId": 925,
+  "name": "Maushold",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Maushold Family Of Four"
+ },
+ {
+  "id": "form-925-maushold-587",
+  "baseDexId": 925,
+  "name": "Maushold",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Maushold Family Of Three"
+ },
+ {
+  "id": "form-931-squawkabilly-588",
+  "baseDexId": 931,
+  "name": "Squawkabilly",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Flying"
+  ],
+  "note": "Squawkabilly Blue"
+ },
+ {
+  "id": "form-931-squawkabilly-589",
+  "baseDexId": 931,
+  "name": "Squawkabilly",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Flying"
+  ],
+  "note": "Squawkabilly Green"
+ },
+ {
+  "id": "form-931-squawkabilly-590",
+  "baseDexId": 931,
+  "name": "Squawkabilly",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Flying"
+  ],
+  "note": "Squawkabilly White"
+ },
+ {
+  "id": "form-931-squawkabilly-591",
+  "baseDexId": 931,
+  "name": "Squawkabilly",
+  "kind": "form",
+  "types": [
+   "Normal",
+   "Flying"
+  ],
+  "note": "Squawkabilly Yellow"
+ },
+ {
+  "id": "form-964-palafin-592",
+  "baseDexId": 964,
+  "name": "Palafin",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Palafin Hero",
+  "stats": {
+   "attack": 322,
+   "defense": 196,
+   "stamina": 225
+  }
+ },
+ {
+  "id": "form-964-palafin-593",
+  "baseDexId": 964,
+  "name": "Palafin",
+  "kind": "form",
+  "types": [
+   "Water"
+  ],
+  "note": "Palafin Zero"
+ },
+ {
+  "id": "form-978-tatsugiri-594",
+  "baseDexId": 978,
+  "name": "Tatsugiri",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Water"
+  ],
+  "note": "Tatsugiri Curly"
+ },
+ {
+  "id": "form-978-tatsugiri-595",
+  "baseDexId": 978,
+  "name": "Tatsugiri",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Water"
+  ],
+  "note": "Tatsugiri Droopy"
+ },
+ {
+  "id": "form-978-tatsugiri-596",
+  "baseDexId": 978,
+  "name": "Tatsugiri",
+  "kind": "form",
+  "types": [
+   "Dragon",
+   "Water"
+  ],
+  "note": "Tatsugiri Stretchy"
+ },
+ {
+  "id": "form-982-dudunsparce-597",
+  "baseDexId": 982,
+  "name": "Dudunsparce",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Dudunsparce Three"
+ },
+ {
+  "id": "form-982-dudunsparce-598",
+  "baseDexId": 982,
+  "name": "Dudunsparce",
+  "kind": "form",
+  "types": [
+   "Normal"
+  ],
+  "note": "Dudunsparce Two"
+ },
+ {
+  "id": "form-999-gimmighoul-599",
+  "baseDexId": 999,
+  "name": "Gimmighoul",
+  "kind": "form",
+  "types": [
+   "Ghost"
+  ],
+  "note": "Gimmighoul Coin A1"
+ },
+ {
+  "id": "form-999-gimmighoul-600",
+  "baseDexId": 999,
+  "name": "Gimmighoul",
+  "kind": "form",
+  "types": [
+   "Ghost"
+  ],
+  "note": "Gimmighoul Coin A2 2026"
+ },
+ {
+  "id": "form-1007-koraidon-601",
+  "baseDexId": 1007,
+  "name": "Koraidon",
+  "kind": "form",
+  "types": [
+   "Fighting",
+   "Dragon"
+  ],
+  "note": "Koraidon Apex"
+ },
+ {
+  "id": "form-1008-miraidon-602",
+  "baseDexId": 1008,
+  "name": "Miraidon",
+  "kind": "form",
+  "types": [
+   "Electric",
+   "Dragon"
+  ],
+  "note": "Miraidon Ultimate"
+ },
+ {
+  "id": "form-1012-poltchageist-603",
+  "baseDexId": 1012,
+  "name": "Poltchageist",
+  "kind": "form",
+  "types": [
+   "Grass",
+   "Ghost"
+  ],
+  "note": "Poltchageist Artisan"
+ },
+ {
+  "id": "form-1012-poltchageist-604",
+  "baseDexId": 1012,
+  "name": "Poltchageist",
+  "kind": "form",
+  "types": [
+   "Grass",
+   "Ghost"
+  ],
+  "note": "Poltchageist Counterfeit"
+ },
+ {
+  "id": "form-1013-sinistcha-605",
+  "baseDexId": 1013,
+  "name": "Sinistcha",
+  "kind": "form",
+  "types": [
+   "Grass",
+   "Ghost"
+  ],
+  "note": "Sinistcha Masterpiece"
+ },
+ {
+  "id": "form-1013-sinistcha-606",
+  "baseDexId": 1013,
+  "name": "Sinistcha",
+  "kind": "form",
+  "types": [
+   "Grass",
+   "Ghost"
+  ],
+  "note": "Sinistcha Unremarkable"
+ },
+ {
+  "id": "gmax-3",
+  "baseDexId": 3,
+  "name": "Gigantamax Venusaur",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-6",
+  "baseDexId": 6,
+  "name": "Gigantamax Charizard",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-9",
+  "baseDexId": 9,
+  "name": "Gigantamax Blastoise",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-12",
+  "baseDexId": 12,
+  "name": "Gigantamax Butterfree",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-25",
+  "baseDexId": 25,
+  "name": "Gigantamax Pikachu",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-52",
+  "baseDexId": 52,
+  "name": "Gigantamax Meowth",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-68",
+  "baseDexId": 68,
+  "name": "Gigantamax Machamp",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-94",
+  "baseDexId": 94,
+  "name": "Gigantamax Gengar",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-99",
+  "baseDexId": 99,
+  "name": "Gigantamax Kingler",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-131",
+  "baseDexId": 131,
+  "name": "Gigantamax Lapras",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-133",
+  "baseDexId": 133,
+  "name": "Gigantamax Eevee",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-143",
+  "baseDexId": 143,
+  "name": "Gigantamax Snorlax",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-569",
+  "baseDexId": 569,
+  "name": "Gigantamax Garbodor",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ },
+ {
+  "id": "gmax-809",
+  "baseDexId": 809,
+  "name": "Gigantamax Melmetal",
+  "kind": "gigantamax",
+  "note": "Requires Max Particles and a G-Max capable species"
+ }
+]

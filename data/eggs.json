@@ -1,0 +1,76 @@
+[
+ {
+  "km": 2,
+  "label": "2 km Egg",
+  "hatchLevel": 20,
+  "species": [
+   1,
+   4,
+   7,
+   172,
+   175,
+   129,
+   133
+  ]
+ },
+ {
+  "km": 5,
+  "label": "5 km Egg",
+  "hatchLevel": 20,
+  "species": [
+   25,
+   63,
+   66,
+   81,
+   92,
+   95,
+   117,
+   123,
+   137,
+   299
+  ]
+ },
+ {
+  "km": 7,
+  "label": "7 km Gift Egg",
+  "hatchLevel": 20,
+  "species": [
+   1,
+   4,
+   7,
+   129,
+   133,
+   175,
+   349
+  ]
+ },
+ {
+  "km": 10,
+  "label": "10 km Egg",
+  "hatchLevel": 20,
+  "species": [
+   147,
+   349,
+   674,
+   123,
+   95,
+   137,
+   208,
+   230
+  ]
+ },
+ {
+  "km": 12,
+  "label": "12 km Strange Egg (Rocket Leaders)",
+  "hatchLevel": 20,
+  "species": [
+   92,
+   95,
+   112,
+   123,
+   349,
+   674,
+   81
+  ]
+ }
+]

@@ -1,0 +1,794 @@
+[
+ {
+  "id": "catch-normal",
+  "name": "Normal-type Catcher",
+  "category": "Catching",
+  "unit": "Normal-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-fire",
+  "name": "Fire-type Catcher",
+  "category": "Catching",
+  "unit": "Fire-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-water",
+  "name": "Water-type Catcher",
+  "category": "Catching",
+  "unit": "Water-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-electric",
+  "name": "Electric-type Catcher",
+  "category": "Catching",
+  "unit": "Electric-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-grass",
+  "name": "Grass-type Catcher",
+  "category": "Catching",
+  "unit": "Grass-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-ice",
+  "name": "Ice-type Catcher",
+  "category": "Catching",
+  "unit": "Ice-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-fighting",
+  "name": "Fighting-type Catcher",
+  "category": "Catching",
+  "unit": "Fighting-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-poison",
+  "name": "Poison-type Catcher",
+  "category": "Catching",
+  "unit": "Poison-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-ground",
+  "name": "Ground-type Catcher",
+  "category": "Catching",
+  "unit": "Ground-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-flying",
+  "name": "Flying-type Catcher",
+  "category": "Catching",
+  "unit": "Flying-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-psychic",
+  "name": "Psychic-type Catcher",
+  "category": "Catching",
+  "unit": "Psychic-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-bug",
+  "name": "Bug-type Catcher",
+  "category": "Catching",
+  "unit": "Bug-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-rock",
+  "name": "Rock-type Catcher",
+  "category": "Catching",
+  "unit": "Rock-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-ghost",
+  "name": "Ghost-type Catcher",
+  "category": "Catching",
+  "unit": "Ghost-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-dragon",
+  "name": "Dragon-type Catcher",
+  "category": "Catching",
+  "unit": "Dragon-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-dark",
+  "name": "Dark-type Catcher",
+  "category": "Catching",
+  "unit": "Dark-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-steel",
+  "name": "Steel-type Catcher",
+  "category": "Catching",
+  "unit": "Steel-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "catch-fairy",
+  "name": "Fairy-type Catcher",
+  "category": "Catching",
+  "unit": "Fairy-type caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "collector",
+  "name": "Collector",
+  "category": "Catching",
+  "unit": "Pokemon caught",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 100
+   },
+   {
+    "tier": "Gold",
+    "requirement": 1000
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 10000
+   }
+  ]
+ },
+ {
+  "id": "jogger",
+  "name": "Jogger",
+  "category": "Walking",
+  "unit": "km walked",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 100
+   },
+   {
+    "tier": "Gold",
+    "requirement": 1000
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 10000
+   }
+  ]
+ },
+ {
+  "id": "breeder",
+  "name": "Breeder",
+  "category": "Hatching",
+  "unit": "Eggs hatched",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 100
+   },
+   {
+    "tier": "Gold",
+    "requirement": 500
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2500
+   }
+  ]
+ },
+ {
+  "id": "backpacker",
+  "name": "Backpacker",
+  "category": "Exploration",
+  "unit": "PokeStops visited",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 100
+   },
+   {
+    "tier": "Silver",
+    "requirement": 1000
+   },
+   {
+    "tier": "Gold",
+    "requirement": 2000
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 10000
+   }
+  ]
+ },
+ {
+  "id": "battle_girl",
+  "name": "Battle Girl",
+  "category": "Gym",
+  "unit": "Gym battles won",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 100
+   },
+   {
+    "tier": "Gold",
+    "requirement": 1000
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 4000
+   }
+  ]
+ },
+ {
+  "id": "gym_leader",
+  "name": "Gym Leader",
+  "category": "Gym",
+  "unit": "Hours defended",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 1
+   },
+   {
+    "tier": "Silver",
+    "requirement": 10
+   },
+   {
+    "tier": "Gold",
+    "requirement": 100
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 1000
+   }
+  ]
+ },
+ {
+  "id": "hero",
+  "name": "Hero",
+  "category": "Raids",
+  "unit": "Raids won",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 100
+   },
+   {
+    "tier": "Gold",
+    "requirement": 1000
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2000
+   }
+  ]
+ },
+ {
+  "id": "champion",
+  "name": "Champion",
+  "category": "Raids",
+  "unit": "Legendary raids won",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 100
+   },
+   {
+    "tier": "Gold",
+    "requirement": 1000
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2000
+   }
+  ]
+ },
+ {
+  "id": "ace_trainer",
+  "name": "Ace Trainer",
+  "category": "Training",
+  "unit": "Training battles won",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 100
+   },
+   {
+    "tier": "Gold",
+    "requirement": 1000
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2000
+   }
+  ]
+ },
+ {
+  "id": "great_thrower",
+  "name": "Great League Veteran",
+  "category": "PvP",
+  "unit": "GO Battle League wins",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 200
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 1000
+   }
+  ]
+ },
+ {
+  "id": "purifier",
+  "name": "Purifier",
+  "category": "Team GO Rocket",
+  "unit": "Shadow Pokemon purified",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 5
+   },
+   {
+    "tier": "Silver",
+    "requirement": 50
+   },
+   {
+    "tier": "Gold",
+    "requirement": 500
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2000
+   }
+  ]
+ },
+ {
+  "id": "hero_rocket",
+  "name": "Hero of the Rocket",
+  "category": "Team GO Rocket",
+  "unit": "Team GO Rocket defeated",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 10
+   },
+   {
+    "tier": "Silver",
+    "requirement": 100
+   },
+   {
+    "tier": "Gold",
+    "requirement": 1000
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 2000
+   }
+  ]
+ },
+ {
+  "id": "pilot",
+  "name": "Pilot",
+  "category": "Trading",
+  "unit": "km from trades",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 1000
+   },
+   {
+    "tier": "Silver",
+    "requirement": 100000
+   },
+   {
+    "tier": "Gold",
+    "requirement": 10000000
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 100000000
+   }
+  ]
+ },
+ {
+  "id": "idol",
+  "name": "Idol",
+  "category": "Buddy",
+  "unit": "Best Buddy Pokemon",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 1
+   },
+   {
+    "tier": "Silver",
+    "requirement": 5
+   },
+   {
+    "tier": "Gold",
+    "requirement": 10
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 20
+   }
+  ]
+ },
+ {
+  "id": "ultimate_buddy",
+  "name": "Best Buddy",
+  "category": "Buddy",
+  "unit": "Buddy hearts earned",
+  "tiers": [
+   {
+    "tier": "Bronze",
+    "requirement": 100
+   },
+   {
+    "tier": "Silver",
+    "requirement": 1000
+   },
+   {
+    "tier": "Gold",
+    "requirement": 10000
+   },
+   {
+    "tier": "Platinum",
+    "requirement": 50000
+   }
+  ]
+ }
+]
