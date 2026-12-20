@@ -2,6 +2,7 @@
 const nextConfig = {
   reactStrictMode: true,
   output: "export",
+  basePath: "/evoline",
   images: { unoptimized: true },
   compress: true,
   compiler: {
