@@ -75,7 +75,7 @@ export default function NativeAndroidBootstrap() {
     if (!Capacitor.isNativePlatform()) return;
 
     void StatusBar.setStyle({ style: Style.Dark }).catch(() => {});
-    void StatusBar.setBackgroundColor({ color: "#020617" }).catch(() => {});
+    void StatusBar.setBackgroundColor({ color: "#18181b" }).catch(() => {});
 
     let disposed = false;
     let onRemoveListener: (() => Promise<void>) | undefined;

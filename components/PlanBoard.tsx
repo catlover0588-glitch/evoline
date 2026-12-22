@@ -99,7 +99,7 @@ export default function PlanBoard() {
         <h2 style={{ marginTop: 0 }}>Next best actions</h2>
         {!ready ? null : plan.length === 0 ? (
           <p className="muted">
-            Nothing queued yet — add Pokémon on the <Link href="/collection" style={{ color: "#38bdf8" }}>Collection</Link> page and set your candy below.
+            Nothing queued yet — add Pokémon on the <Link href="/collection" style={{ color: "#dc2626", fontWeight: 700, textDecoration: "underline" }}>Collection</Link> page and set your candy below.
           </p>
         ) : (
           <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: 12 }}>
@@ -126,7 +126,7 @@ export default function PlanBoard() {
                     )}
                     {a.href && (
                       <div style={{ marginTop: 8 }}>
-                        <Link href={a.href} className="muted" style={{ color: "#38bdf8", fontWeight: 600 }}>Open →</Link>
+                        <Link href={a.href} style={{ color: "#dc2626", fontWeight: 700, textDecoration: "underline" }}>Open →</Link>
                       </div>
                     )}
                   </div>
@@ -155,7 +155,7 @@ export default function PlanBoard() {
                   min={0}
                   value={candy.value[f.root] ?? 0}
                   onChange={(e) => setCandy(f.root, Number(e.target.value))}
-                  style={{ width: 64, padding: "4px 8px", borderRadius: 8, background: "#1e293b", border: "1px solid #334155", color: "#f8fafc", textAlign: "right" }}
+                  style={{ width: 64, padding: "4px 8px", borderRadius: 0, background: "#ffffff", border: "2px solid #000", color: "#09090b", textAlign: "right" }}
                 />
               </div>
             ))}
@@ -192,7 +192,7 @@ export default function PlanBoard() {
                         prev.map((x) => (x.id === inc.id ? { ...x, km: Number(e.target.value) } : x))
                       )
                     }
-                    style={{ background: "#1e293b", color: "#f8fafc", padding: "4px 8px", borderRadius: 8, border: "1px solid #334155" }}
+                    style={{ background: "#ffffff", color: "#09090b", padding: "4px 8px", borderRadius: 0, border: "2px solid #000" }}
                   >
                     {pools.map((p) => <option key={p.km} value={p.km}>{p.label}</option>)}
                   </select>
@@ -213,10 +213,10 @@ export default function PlanBoard() {
                         prev.map((x) => (x.id === inc.id ? { ...x, walked: Number(e.target.value) } : x))
                       )
                     }
-                    style={{ width: 70, padding: "2px 6px", borderRadius: 6, background: "#1e293b", border: "1px solid #334155", color: "#f8fafc", textAlign: "right" }}
+                    style={{ width: 70, padding: "2px 6px", borderRadius: 0, background: "#ffffff", border: "2px solid #000", color: "#09090b", textAlign: "right" }}
                   />
                 </div>
-                <div style={{ marginTop: 8, fontSize: 13, fontWeight: 600, color: "#38bdf8" }}>
+                <div style={{ marginTop: 8, fontSize: 13, fontWeight: 700, color: "#dc2626" }}>
                   Remaining: {Math.max(0, inc.km - inc.walked).toFixed(1)} km
                 </div>
               </div>

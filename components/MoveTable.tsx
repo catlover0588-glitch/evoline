@@ -21,7 +21,7 @@ export default function MoveTable({ moves, opts = {} }: { moves: Move[]; opts?: 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px 8px", fontSize: 12 }} className="muted">
               <div>Power: <strong style={{ color: "#f8fafc" }}>{m.power}</strong></div>
               <div>Energy: <strong style={{ color: "#f8fafc" }}>{m.category === "charged" ? m.energy : `+${m.energy}`}</strong></div>
-              <div>DPS: <strong style={{ color: "#38bdf8" }}>{dps.toFixed(2)}</strong></div>
+              <div>DPS: <strong style={{ color: "#dc2626" }}>{dps.toFixed(2)}</strong></div>
               <div>{metricLabel}: <strong style={{ color: "#5eead4" }}>{metric}</strong></div>
             </div>
           </div>

@@ -1,13 +1,18 @@
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import Link from "next/link";
-import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import { Toaster } from "sonner";
 import NativeAndroidBootstrap from "@/components/NativeAndroidBootstrap";
+import ConsoleHeader from "@/components/ConsoleHeader";
 import SiteNavigation from "@/components/SiteNavigation";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
-import { publicPath } from "@/lib/publicPath";
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-heading",
+  display: "swap",
+});
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -28,23 +33,19 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#020617",
+  themeColor: "#18181b",
   width: "device-width",
   initialScale: 1,
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={`${plusJakartaSans.variable} ${jetbrainsMono.variable}`}>
+    <html
+      lang="en"
+      className={`${spaceGrotesk.variable} ${plusJakartaSans.variable} ${jetbrainsMono.variable}`}
+    >
       <body>
-        <header className="site-header">
-          <div className="container header-inner">
-            <Link href="/" className="brand">
-              Evol<span>ine</span>
-            </Link>
-            <SiteNavigation variant="desktop" />
-          </div>
-        </header>
+        <ConsoleHeader />
         <SiteNavigation variant="mobile" />
         <main className="container">{children}</main>
         <footer className="footer">
@@ -52,7 +53,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           account, no tracking. Unofficial fan project — not affiliated with Niantic, Scopely,
           Nintendo or The Pokémon Company.
         </footer>
-        <Toaster richColors position="bottom-right" theme="dark" />
+        <Toaster richColors position="bottom-right" />
         <ServiceWorkerRegister />
         <NativeAndroidBootstrap />
       </body>

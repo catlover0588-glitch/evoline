@@ -80,11 +80,16 @@ export function useCollection() {
     }
     persist(next);
   }, [persist]);
+  const update = useCallback(
+    (id: string, patch: Partial<CollectionEntry>) =>
+      persist(loadCollection().map((e) => (e.id === id ? { ...e, ...patch } : e))),
+    [persist]
+  );
   const remove = useCallback(
     (id: string) => persist(loadCollection().filter((e) => e.id !== id)),
     [persist]
   );
   const clear = useCallback(() => persist([]), [persist]);
 
-  return { list, ready, add, addMany, mergeBySourceId, remove, clear, persist };
+  return { list, ready, add, addMany, mergeBySourceId, update, remove, clear, persist };
 }

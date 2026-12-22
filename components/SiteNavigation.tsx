@@ -2,44 +2,44 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, Layers, ListCheck, MoreHorizontal } from "lucide-react";
+import { BookOpen, ChevronDown, Layers, ListCheck, MoreHorizontal } from "@/components/pc/icons";
 
-const LINKS = [
+const PRIMARY_DESKTOP = [
   { href: "/", label: "Pokédex" },
+  { href: "/collection", label: "PC Boxes" },
+  { href: "/matrix", label: "Matrix" },
+  { href: "/audit", label: "Audit" },
   { href: "/plan", label: "Plan" },
+] as const;
+
+const MORE_DESKTOP = [
   { href: "/moves", label: "Moves" },
   { href: "/forms", label: "Forms" },
-  { href: "/matrix", label: "Matrix" },
-  { href: "/tools", label: "Tools" },
   { href: "/odds", label: "Odds" },
-  { href: "/audit", label: "Audit" },
-  { href: "/collection", label: "Collection" },
+  { href: "/calculator", label: "CP Calculator" },
   { href: "/leagues", label: "Leagues" },
-  { href: "/calculator", label: "CP" },
-  { href: "/type-chart", label: "Types" },
+  { href: "/type-chart", label: "Type Chart" },
+  { href: "/tools", label: "Trainer Tools" },
   { href: "/changelog", label: "Changelog" },
 ] as const;
 
-const PRIMARY_LINKS = [LINKS[0], LINKS[8], LINKS[1]];
-const MORE_LINKS = LINKS.filter(
-  (link) => !PRIMARY_LINKS.some((primary) => primary.href === link.href)
-);
+const MOBILE_PRIMARY = [
+  { href: "/", label: "Pokédex", icon: "dex" as const },
+  { href: "/collection", label: "Boxes", icon: "collection" as const },
+  { href: "/plan", label: "Plan", icon: "plan" as const },
+];
+
+const MOBILE_MORE = [
+  { href: "/matrix", label: "Matrix" },
+  { href: "/audit", label: "Audit" },
+  ...MORE_DESKTOP,
+];
 
 function NavigationIcon({ name }: { name: "dex" | "collection" | "plan" | "more" }) {
   const iconProps = { className: "w-5 h-5", strokeWidth: 2, "aria-hidden": true };
-
-  if (name === "dex") {
-    return <BookOpen {...iconProps} />;
-  }
-
-  if (name === "collection") {
-    return <Layers {...iconProps} />;
-  }
-
-  if (name === "plan") {
-    return <ListCheck {...iconProps} />;
-  }
-
+  if (name === "dex") return <BookOpen {...iconProps} />;
+  if (name === "collection") return <Layers {...iconProps} />;
+  if (name === "plan") return <ListCheck {...iconProps} />;
   return <MoreHorizontal {...iconProps} />;
 }
 
@@ -47,55 +47,75 @@ export default function SiteNavigation({ variant }: { variant: "desktop" | "mobi
   const pathname = usePathname();
   const isCurrent = (href: string) =>
     href === "/" ? pathname === href : pathname === href || pathname.startsWith(`${href}/`);
-  const isMoreCurrent = MORE_LINKS.some((link) => isCurrent(link.href));
+  const activeMore = MORE_DESKTOP.find((link) => isCurrent(link.href));
+  const isMobileMoreCurrent = MOBILE_MORE.some((link) => isCurrent(link.href));
 
-  const closeMore = (e: React.MouseEvent<HTMLAnchorElement>) => {
+  const closeDropdown = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.currentTarget.closest("details")?.removeAttribute("open");
   };
 
   if (variant === "desktop") {
     return (
-      <nav className="nav" aria-label="Primary navigation">
-        {LINKS.map((link) => (
+      <nav className="nav" aria-label="Primary navigation" data-testid="main-nav">
+        {PRIMARY_DESKTOP.map((link) => (
           <Link
             href={link.href}
             key={link.href}
+            className="nav-link"
             aria-current={isCurrent(link.href) ? "page" : undefined}
           >
             {link.label}
           </Link>
         ))}
+        <details className="nav-dropdown">
+          <summary
+            className={`nav-link${activeMore ? " is-active" : ""}`}
+            data-testid="nav-more-trigger"
+          >
+            {activeMore ? activeMore.label : "GO Tools"}
+            <ChevronDown className="size-3.5" aria-hidden="true" />
+          </summary>
+          <div className="nav-dropdown-menu">
+            {MORE_DESKTOP.map((link) => (
+              <Link
+                href={link.href}
+                key={link.href}
+                onClick={closeDropdown}
+                aria-current={isCurrent(link.href) ? "page" : undefined}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+        </details>
       </nav>
     );
   }
 
   return (
     <nav className="mobile-nav" aria-label="Primary navigation">
-      {PRIMARY_LINKS.map((link, index) => {
-        const icon = index === 0 ? "dex" : index === 1 ? "collection" : "plan";
-        return (
-          <Link
-            className="mobile-nav-item"
-            href={link.href}
-            key={link.href}
-            aria-current={isCurrent(link.href) ? "page" : undefined}
-          >
-            <NavigationIcon name={icon} />
-            <span>{link.label}</span>
-          </Link>
-        );
-      })}
+      {MOBILE_PRIMARY.map((link) => (
+        <Link
+          className="mobile-nav-item"
+          href={link.href}
+          key={link.href}
+          aria-current={isCurrent(link.href) ? "page" : undefined}
+        >
+          <NavigationIcon name={link.icon} />
+          <span>{link.label}</span>
+        </Link>
+      ))}
       <details className="mobile-nav-more">
-        <summary className="mobile-nav-item" aria-current={isMoreCurrent ? "page" : undefined}>
+        <summary className="mobile-nav-item" aria-current={isMobileMoreCurrent ? "page" : undefined}>
           <NavigationIcon name="more" />
           <span>More</span>
         </summary>
         <div className="mobile-nav-menu">
-          {MORE_LINKS.map((link) => (
+          {MOBILE_MORE.map((link) => (
             <Link
               href={link.href}
               key={link.href}
-              onClick={closeMore}
+              onClick={closeDropdown}
               aria-current={isCurrent(link.href) ? "page" : undefined}
             >
               {link.label}
