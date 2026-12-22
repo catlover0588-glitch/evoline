@@ -8,13 +8,16 @@
       "inAgents": true,
       "runOptions": {
         "runOn": "worktreeCreated"
-      }
+      },
+      "problemMatcher": []
     },
     {
       "label": "Start Evoline dev server",
       "type": "shell",
       "command": "npm run dev",
-      "inAgents": true
+      "inAgents": true,
+      "isBackground": true,
+      "problemMatcher": []
     }
   ]
 }
