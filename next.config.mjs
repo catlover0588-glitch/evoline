@@ -1,8 +1,13 @@
 /** @type {import('next').NextConfig} */
+const basePath = process.env.GITHUB_ACTIONS === "true" ? "/evoline" : "";
+
 const nextConfig = {
   reactStrictMode: true,
   output: "export",
-  basePath: "/evoline",
+  basePath,
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
   images: { unoptimized: true },
   compress: true,
   compiler: {

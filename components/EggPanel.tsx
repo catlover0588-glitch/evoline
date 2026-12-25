@@ -25,7 +25,7 @@ export default function EggPanel() {
                 <tr key={h.dexId}>
                   <td style={{ width: 56 }}><Sprite dexId={h.dexId} size={40} /></td>
                   <td>
-                    <Link href={`/pokemon/${h.dexId}`} style={{ color: "#38bdf8" }}>{h.name}</Link>
+                    <Link href={`/pokemon/${h.dexId}`} style={{ color: "#dc2626", fontWeight: 700, textDecoration: "underline" }}>{h.name}</Link>
                   </td>
                   <td>{h.cpMin} – {h.cpMax}</td>
                 </tr>

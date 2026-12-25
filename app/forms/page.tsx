@@ -23,7 +23,7 @@ export default function FormsPage() {
                 <div className="card" key={f.id}>
                   <Sprite dexId={f.baseDexId} size={64} variant="home" />
                   <div className="card-title" style={{ marginTop: 6 }}>
-                    <Link href={`/pokemon/${f.baseDexId}`} style={{ color: "#38bdf8" }}>{f.name}</Link>
+                    <Link href={`/pokemon/${f.baseDexId}`} style={{ color: "#dc2626", fontWeight: 700, textDecoration: "underline" }}>{f.name}</Link>
                   </div>
                   <div className="muted">
                     {f.region ? `${f.region} · ` : ""}{base?.name ?? `#${f.baseDexId}`}

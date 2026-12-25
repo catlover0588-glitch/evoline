@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install dependencies",
+      "type": "shell",
+      "command": "npm ci",
+      "inAgents": true,
+      "runOptions": {
+        "runOn": "worktreeCreated"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Start Evoline dev server",
+      "type": "shell",
+      "command": "npm run dev",
+      "inAgents": true,
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

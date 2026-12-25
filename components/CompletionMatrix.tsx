@@ -31,7 +31,7 @@ export default function CompletionMatrix() {
       </h2>
       <p className="muted">
         Every way a species can be “collected”. Add entries with the right attributes on the{" "}
-        <Link href="/collection" style={{ color: "#38bdf8" }}>Collection</Link> page and this fills in.
+        <Link href="/collection" style={{ color: "#dc2626", fontWeight: 700, textDecoration: "underline" }}>Collection</Link> page and this fills in.
       </p>
 
       <div style={{ display: "grid", gap: 14, marginTop: 10 }}>

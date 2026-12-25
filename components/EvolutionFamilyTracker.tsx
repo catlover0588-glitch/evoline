@@ -75,12 +75,8 @@ export default function EvolutionFamilyTracker() {
               key={fam.root}
               className="card"
               style={{
-                borderColor: isComplete ? "#2dd4bf" : fam.ownedCount > 0 ? "#38bdf8" : "#1e293b",
-                background: isComplete
-                  ? "linear-gradient(145deg, #0c2824 0%, #0b1220 70%)"
-                  : fam.ownedCount > 0
-                  ? "linear-gradient(145deg, #0c2030 0%, #0b1220 70%)"
-                  : "#0b1220",
+                borderColor: "#000",
+                background: isComplete ? "#d1e7dd" : fam.ownedCount > 0 ? "#fefce8" : "#ffffff",
               }}
             >
               <div className="row" style={{ justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
@@ -96,9 +92,9 @@ export default function EvolutionFamilyTracker() {
                 <div
                   className="owned-pill"
                   style={{
-                    color: isComplete ? "#5read4" : "#38bdf8",
-                    borderColor: isComplete ? "#0f766e" : "#0369a1",
-                    background: isComplete ? "#102e33" : "#082f49",
+                    color: isComplete ? "#0f281e" : "#18181b",
+                    borderColor: "#000",
+                    background: isComplete ? "#8ba888" : "#fef08a",
                   }}
                 >
                   {fam.pct}%
@@ -119,13 +115,13 @@ export default function EvolutionFamilyTracker() {
                       title={`${m.name} (#${m.dexId}) — ${owned ? "Owned" : "Missing"}`}
                       style={{
                         padding: "4px 8px",
-                        borderRadius: "8px",
+                        borderRadius: "0",
                         fontSize: "12px",
-                        background: owned ? "#102e33" : "#111827",
-                        color: owned ? "#5read4" : "#64748b",
-                        border: `1px solid ${owned ? "#0f766e" : "#1f2937"}`,
+                        background: owned ? "#8ba888" : "#f4f4f5",
+                        color: owned ? "#0f281e" : "#52525b",
+                        border: "2px solid #000",
                         textDecoration: "none",
-                        fontWeight: 600,
+                        fontWeight: 700,
                       }}
                     >
                       #{m.dexId} {m.name} {owned ? "✓" : "·"}

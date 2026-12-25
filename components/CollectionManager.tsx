@@ -14,14 +14,15 @@ import Sprite from "./Sprite";
 import FlagBadge from "./FlagBadge";
 import QuickAdd from "./QuickAdd";
 import EvolutionFamilyGrid from "./EvolutionFamilyGrid";
+import PCBoxWorkstation from "./pc/PCBoxWorkstation";
 
 export default function CollectionManager() {
-  const { list, ready, remove, clear } = useCollection();
+  const { list, ready, update, remove, clear } = useCollection();
   const [gridRef] = useAutoAnimate();
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [query, setQuery] = useState("");
   const [letter, setLetter] = useState("");
-  const [viewMode, setViewMode] = useState<"grid" | "list" | "families">("grid");
+  const [viewMode, setViewMode] = useState<"boxes" | "grid" | "list" | "families">("boxes");
   const allSpecies = getAllSpecies();
   const families = useMemo(() => getEvolutionFamilies(allSpecies), [allSpecies]);
   const totalSpecies = allSpecies.length;
@@ -171,7 +172,7 @@ export default function CollectionManager() {
   }
 
   const CATEGORIES = [
-    { id: "all", label: "All Pokémon", count: summary.total, color: "#38bdf8" },
+    { id: "all", label: "All Pokémon", count: summary.total, color: "#dc2626" },
     { id: "legendary", label: "Legendary", count: summary.counts.legendary, color: "#c084fc" },
     { id: "shiny", label: "Shiny", count: summary.counts.shiny, color: "#fbbf24" },
     { id: "hundo", label: "Hundos (100%)", count: summary.counts.hundo, color: "#34d399" },
@@ -243,7 +244,9 @@ export default function CollectionManager() {
         ))}
       </section>
 
-      <QuickAdd collapsible />
+      <div id="quick-add">
+        <QuickAdd collapsible />
+      </div>
 
       <section className="panel collection-list-panel" aria-label="Collection entries">
         <div className="collection-list-heading">
@@ -257,12 +260,32 @@ export default function CollectionManager() {
                 : "Loading your collection…"}
             </p>
           </div>
-          {list.length > 0 && (
-            <button className="btn btn-ghost" onClick={clear}>Clear all</button>
-          )}
+          <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+            <div className="view-toggle" role="group" aria-label="Collection layout">
+              <button type="button" aria-pressed={viewMode === "boxes"} className={viewMode === "boxes" ? "active" : ""} onClick={() => setViewMode("boxes")}>PC Boxes</button>
+              <button type="button" aria-pressed={viewMode === "grid"} className={viewMode === "grid" ? "active" : ""} onClick={() => setViewMode("grid")}>Grid</button>
+              <button type="button" aria-pressed={viewMode === "list"} className={viewMode === "list" ? "active" : ""} onClick={() => setViewMode("list")}>List</button>
+              <button type="button" aria-pressed={viewMode === "families"} className={viewMode === "families" ? "active" : ""} onClick={() => setViewMode("families")}>Families</button>
+            </div>
+            {list.length > 0 && (
+              <button className="btn btn-ghost" onClick={clear}>Clear all</button>
+            )}
+          </div>
         </div>
 
-        {!ready ? null : (
+        {!ready ? null : viewMode === "boxes" ? (
+          <PCBoxWorkstation
+            entries={list}
+            onUpdateEntry={update}
+            onRemoveEntry={remove}
+            onAddNew={() => {
+              const el = document.getElementById("quick-add");
+              el?.scrollIntoView({ behavior: "smooth", block: "start" });
+              const btn = el?.querySelector<HTMLButtonElement>("button.quick-add-toggle");
+              if (btn && btn.getAttribute("aria-expanded") !== "true") btn.click();
+            }}
+          />
+        ) : (
           <>
             <div className="collection-controls">
               <input
@@ -281,11 +304,6 @@ export default function CollectionManager() {
                   ))}
                 </select>
               </label>
-              <div className="view-toggle" role="group" aria-label="Collection layout">
-                <button type="button" aria-pressed={viewMode === "grid"} className={viewMode === "grid" ? "active" : ""} onClick={() => setViewMode("grid")}>Grid</button>
-                <button type="button" aria-pressed={viewMode === "list"} className={viewMode === "list" ? "active" : ""} onClick={() => setViewMode("list")}>List</button>
-                <button type="button" aria-pressed={viewMode === "families"} className={viewMode === "families" ? "active" : ""} onClick={() => setViewMode("families")}>Families</button>
-              </div>
             </div>
             {filteredList.length === 0 ? (
               <p className="collection-empty-state">

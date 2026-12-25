@@ -1,18 +1,28 @@
 {
     "tasks.tasks": [
         {
-            "type": "npm",
-            "script": "install",
-            "group": {
-                "kind": "build",
-                "isDefault": true
+            "label": "Install dependencies",
+            "type": "shell",
+            "command": "npm ci",
+            "inAgents": true,
+            "runOptions": {
+                "runOn": "worktreeCreated"
             },
-            "problemMatcher": [],
-            "label": "npm: install",
-            "detail": "install dependencies from package"
+            "problemMatcher": [
+                "$go"
+            ]
+        },
+        {
+            "label": "Start Evoline dev server",
+            "type": "shell",
+            "command": "npm run dev",
+            "inAgents": true
         }
     ],
     "notebook.codeActionsOnSave": {
         
-    }
+    },
+    "workbench.editor.enablePreviewFromCodeNavigation": true,
+    "workbench.editor.enablePreviewFromQuickOpen": true,
+    "markdown.validate.enabled": true
 }

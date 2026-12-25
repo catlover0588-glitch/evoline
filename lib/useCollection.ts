@@ -5,6 +5,7 @@ import type { CollectionEntry } from "./types";
 import { loadCollection, saveCollection, subscribeCollection } from "./collection";
 import { getAllSpecies } from "./data";
 import { makeResolver, parseJSON } from "./importExport";
+import { publicPath } from "./publicPath";
 
 const SEED_VERSION_KEY = "evoline_seed_version_v5";
 
@@ -16,7 +17,7 @@ async function checkAndApplySeed(): Promise<CollectionEntry[] | null> {
   if (seedVer === "5" && current.length > 0) return null;
 
   try {
-    const response = await fetch("/evoline-collection.json", { cache: "no-store" });
+    const response = await fetch(publicPath("/evoline-collection.json"), { cache: "no-store" });
     if (!response.ok) return null;
 
     const text = await response.text();
@@ -79,11 +80,16 @@ export function useCollection() {
     }
     persist(next);
   }, [persist]);
+  const update = useCallback(
+    (id: string, patch: Partial<CollectionEntry>) =>
+      persist(loadCollection().map((e) => (e.id === id ? { ...e, ...patch } : e))),
+    [persist]
+  );
   const remove = useCallback(
     (id: string) => persist(loadCollection().filter((e) => e.id !== id)),
     [persist]
   );
   const clear = useCallback(() => persist([]), [persist]);
 
-  return { list, ready, add, addMany, mergeBySourceId, remove, clear, persist };
+  return { list, ready, add, addMany, mergeBySourceId, update, remove, clear, persist };
 }

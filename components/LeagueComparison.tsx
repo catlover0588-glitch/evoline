@@ -117,7 +117,7 @@ export default function LeagueComparison() {
                     <td>{r.cp}</td>
                     <td>
                       {r.glEval ? (
-                        <span style={{ color: r.glEval.isRuleOfThumbIdeal ? "#5eead4" : "#e2e8f0" }}>
+                        <span style={{ color: r.glEval.isRuleOfThumbIdeal ? "#15803d" : "#18181b", fontWeight: r.glEval.isRuleOfThumbIdeal ? 700 : 500 }}>
                           {r.glEval.label}
                         </span>
                       ) : (
