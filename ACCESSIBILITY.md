@@ -1,13 +1,12 @@
-# Accessibility
-# Accessibility Statement
-
-## Our Commitment
+# Our Commitment
 
 At **Evoline**, we believe technology should be accessible, inclusive, and usable by everyone, regardless of disability, ability, experience, or device.
 
 We are committed to identifying and reducing accessibility barriers throughout the development process.
 
-Our accessibility goals are guided by the **Web Content Accessibility Guidelines (WCAG) 2.2 Level AA**, where applicable.
+##Accessibility Statement 
+
+accessibility goals are guided by the **Web Content Accessibility Guidelines (WCAG) 2.2 Level AA**, where applicable.
 
 ## Supported Environments
 
